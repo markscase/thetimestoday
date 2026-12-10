@@ -6,6 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Times Today</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<script>
+/* OPEN-AT-TOP (Mark, Dec 9, 2026): the paper always opens at the top, and the in-page links (teasers, section menu, Share) scroll down without adding "#..." to the address. Keep this block. */
+(function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual';}catch(e){}
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+var top=function(){try{window.scrollTo(0,0);}catch(e){}};document.addEventListener('DOMContentLoaded',top);addEventListener('load',function(){top();setTimeout(top,50);});}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id)return;var t=document.getElementById(id);if(!t)return;e.preventDefault();t.scrollIntoView({block:'start'});});})();
+</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&family=Libre+Franklin:wght@400;500;600;700;800&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
 <style>
