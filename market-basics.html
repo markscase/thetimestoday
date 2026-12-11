@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Basics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..800&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a patient teacher on the money page of a good daily paper: plain words, short bullets, no jargon
+   IDEA: a newspaper's "Market Basics" reference box, clipped and kept by the reader
+   PICTURE: the question box itself, then a pen-and-ink seesaw for bond prices and yields
+   COLOUR and TYPE: newsprint, black ink, oxblood accent, as in The Times Today; Newsreader with Libre Franklin labels
+   LAYOUT: ask box on top, topic index, then one card per topic in two columns, closing with how it all connects */
+:root{color-scheme:light;--paper:#fbfaf6;--desk:#d8d5ce;--ink:#151515;--ink2:#3b3b3b;--mute:#6b6b6b;--red:#8e1b1b;--hair:#cfccc4;--tint:#f5ece8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 Newsreader,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--red);font-weight:600}
+.sheet{max-width:1100px;margin:22px auto;background:var(--paper);padding:18px clamp(14px,3.5vw,44px) 30px;box-shadow:0 1px 3px rgba(0,0,0,.12),0 10px 34px rgba(0,0,0,.14)}
+.lab{font:700 12.5px/1.3 "Libre Franklin",sans-serif}
+html{scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="sheet">
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:6px;font:600 12.5px "Libre Franklin",sans-serif;color:var(--ink2)}
+.top a{font-weight:700}
+.hd{text-align:center;padding:16px 0 12px;border-bottom:3px double var(--ink)}
+.hd .kk{color:var(--red)}
+.hd h1{margin:6px 0 6px;font:700 clamp(32px,5vw,50px)/1.05 Newsreader,serif;font-variation-settings:"opsz" 72;letter-spacing:-.5px;text-wrap:balance}
+.hd p{margin:0 auto;max-width:640px;font:italic 400 clamp(17px,2vw,20px)/1.4 Newsreader,serif;color:var(--ink2)}
+</style>
+<div class="top"><span>From <a href="https://thetimestoday.org/">The Times Today</a> · A daily edition of The Last Days Times</span><a href="https://thetimestoday.org/">← Back to today’s paper</a></div>
+<header class="hd">
+  <div class="lab kk">Markets &amp; Money, Made Plain</div>
+  <h1>Market Basics</h1>
+  <p>What the numbers in our market strip mean, how they move together, and why they matter at the kitchen table.</p>
+</header>
+
+
+<style>
+.idx{display:flex;flex-wrap:wrap;gap:2px 0;margin-top:20px;background:var(--tint);border-top:3px solid var(--red);border-bottom:1px solid var(--hair);padding:2px 6px}
+.idx a{padding:9px 10px;text-decoration:none;font:700 13px/1.2 "Libre Franklin",sans-serif}
+.idx a+a{border-left:1px solid #dcc9c2}
+.idx a:hover{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:6px}
+.card{padding:16px 0 14px;border-bottom:1px solid var(--hair);scroll-margin-top:14px}
+.card .lab{color:var(--red);margin-bottom:3px}
+.card h3{margin:0 0 6px;font:700 22px/1.18 Newsreader,serif;font-variation-settings:"opsz" 36;text-wrap:balance}
+.card ul{margin:0;padding-left:20px}
+.card li{margin:0 0 6px;font-size:16.5px;line-height:1.5}
+.card li::marker{color:var(--red)}
+.card b{font-weight:700}
+.why{margin:8px 0 0;padding:7px 10px;background:var(--tint);border-left:3px solid var(--red);font-size:15.5px;line-height:1.45}
+.why b{font:700 12.5px "Libre Franklin",sans-serif;color:var(--red);margin-right:4px}
+.fig{margin:10px 0 4px;border:1px solid var(--ink);background:#fff;line-height:0}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font:400 12.5px/1.4 "Libre Franklin",sans-serif;color:var(--mute);margin:4px 0 6px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<style>
+.idxlab{margin:22px 0 5px;font:800 11.5px "Libre Franklin",sans-serif;letter-spacing:.08em;color:var(--ink)}
+.idxbtn{display:flex;width:100%;align-items:center;gap:12px;background:var(--red);color:#fff;border:0;min-height:40px;padding:0 16px;cursor:pointer;text-align:left}
+.idxbtn:hover{background:#7a1616}
+.idxbtn svg{flex:none}
+.idxbtn .ib1{flex:1;font:800 15.5px "Libre Franklin",sans-serif;letter-spacing:.06em}
+.idxbtn .ib2{font:600 12.5px "Libre Franklin",sans-serif;opacity:.92}
+.idxbtn .chev{transition:transform .15s}
+.idxbtn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.idx{display:none!important;margin-top:0!important;border-top:0!important;border-bottom:3px solid var(--red)!important}
+.idx.open{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))}
+.idx.open a{border-left:0!important;border-bottom:1px solid #dcc9c2;padding:11px 12px;color:var(--red)}
+@media(max-width:760px){.idxlab{display:none}.idxbtn{min-height:50px}.idxbtn .ib1{font-size:15px}.idx.open{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<div class="idxlab">FIND YOUR WAY AROUND THIS PAGE</div>
+<button type="button" class="idxbtn" id="idxbtn" aria-expanded="false" aria-controls="idx"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="ib1">VIEW ALL SECTIONS</span><span class="ib2" id="idxhint">Click to open</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<nav class="idx" id="idx" aria-label="Topics"></nav>
+<script>(function(){var b=document.getElementById('idxbtn'),n=document.getElementById('idx'),mq=window.matchMedia('(max-width:760px)');function hint(o){var h=document.getElementById('idxhint');if(h)h.textContent=mq.matches?(o?'Tap to close':'Tap to open'):(o?'Click to close':'Click to open');}hint(false);b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');hint(o);});n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false');hint(false);}});})();</script>
+<div class="grid" id="grid"></div>
+
+<style>
+.chain{margin-top:24px;border-top:4px solid var(--ink);padding-top:14px}
+.chain h2{margin:0 0 4px;font:700 clamp(24px,3vw,32px)/1.12 Newsreader,serif;text-align:center}
+.chain .dk{margin:0 auto 14px;text-align:center;color:var(--ink2);font-style:italic;max-width:720px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.steps li{background:#fff;border:1px solid var(--ink);border-top:3px solid var(--red);padding:10px 12px;font-size:15.5px;line-height:1.45}
+.steps li b{display:block;font:800 12px "Libre Franklin",sans-serif;color:var(--red);margin-bottom:3px}
+.note{margin:12px 0 0;font:400 13px/1.5 "Libre Franklin",sans-serif;color:var(--mute);text-align:center}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.foot{margin-top:22px;border-top:3px double var(--ink);padding-top:10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;font:500 12.5px/1.5 "Libre Franklin",sans-serif;color:var(--ink2)}
+</style>
+<section class="chain" id="together">
+  <h2>How It All Fits Together</h2>
+  <p class="dk">One common chain of events. Markets often, but not always, move this way.</p>
+  <ol class="steps">
+    <li><b>1 · Prices run hot</b>A monthly report shows inflation higher than expected.</li>
+    <li><b>2 · The Fed leans tougher</b>Investors expect the Federal Reserve to keep rates high or raise them.</li>
+    <li><b>3 · Yields climb</b>The 10-year Treasury yield rises, and mortgage and car-loan rates follow.</li>
+    <li><b>4 · The dollar firms</b>Higher U.S. rates draw money from abroad, so the dollar index often rises.</li>
+    <li><b>5 · Gold often dips</b>Gold pays no interest, so it looks less attractive when bonds pay more.</li>
+    <li><b>6 · Stocks wobble</b>Borrowing costs more and future profits are worth less today; fast-growing tech stocks usually feel it most.</li>
+  </ol>
+  <p class="note">Run it backward (cooler inflation, rate cuts expected) and the arrows tend to flip.</p>
+</section>
+
+<style>
+.ask{margin-top:26px;scroll-margin-top:14px;background:#fff;border:1px solid var(--ink);border-top:4px solid var(--red);padding:16px clamp(14px,2.5vw,24px) 14px}
+.ask h2{margin:0 0 4px;font:700 clamp(23px,2.8vw,29px)/1.15 Newsreader,serif}
+.ask .sub{margin:0 0 12px;color:var(--ink2);font-size:16px}
+.ask label{display:block;font:700 13px "Libre Franklin",sans-serif;margin-bottom:6px}
+.ask textarea{width:100%;min-height:92px;resize:vertical;border:1px solid var(--ink);padding:10px 12px;font:400 16px/1.45 "Libre Franklin",sans-serif;color:var(--ink);background:var(--paper)}
+.ask textarea:focus{outline:2px solid var(--red);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.chips span{font:600 12px "Libre Franklin",sans-serif;color:var(--mute);align-self:center;margin-right:2px}
+.chips button{border:1px solid var(--hair);background:var(--tint);color:var(--ink);font:500 13.5px/1.2 "Libre Franklin",sans-serif;padding:8px 10px;min-height:40px;cursor:pointer;text-align:left}
+.chips button:hover,.chips button:focus-visible{border-color:var(--red);outline:none}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:var(--red);color:#fff!important;text-decoration:none;font:700 15.5px "Libre Franklin",sans-serif;border:0}
+.go:hover{background:#6e1414}.go[aria-disabled=true]{background:#b9a9a6;pointer-events:none}
+.cp{min-height:46px;padding:0 14px;border:1px solid var(--ink);background:#fff;font:600 14px "Libre Franklin",sans-serif;cursor:pointer;color:var(--ink)}
+.cp:hover{background:var(--tint)}
+.msg{font:500 13px "Libre Franklin",sans-serif;color:var(--red);min-height:1em}
+.how{margin:12px 0 0;padding-top:10px;border-top:1px dotted var(--hair);font:400 13px/1.5 "Libre Franklin",sans-serif;color:var(--mute)}
+</style>
+<section class="ask" id="ask" aria-labelledby="askh">
+  <h2 id="askh">Still have a question? Ask Claude.</h2>
+  <p class="sub">Didn’t find what you were looking for above? Type any question about markets, money or the economy. Claude will answer in plain, everyday language, in short bullet points.</p>
+  <label for="q">Your question</label>
+  <textarea id="q" maxlength="600" placeholder="For example: Why do mortgage rates go up when the 10-year Treasury yield rises?"></textarea>
+  <div class="chips" id="chips"><span>Or try one:</span></div>
+  <div class="row">
+    <a class="go" id="go" href="https://claude.ai/new" aria-disabled="true">Ask Claude →</a>
+    <button class="cp" id="cp" type="button">Copy question</button>
+    <span class="msg" id="msg" aria-live="polite"></span>
+  </div>
+  <p class="how">Claude opens in a new tab with your question filled in; press Enter to send. A free Claude account is needed. If the box there is empty, use “Copy question” here and paste it in. Answers are general education, not investment advice.</p>
+</section>
+<footer class="foot">
+  <span><b>The Times Today</b> · P.O. Box 330852 · Murfreesboro, TN 37133</span>
+  <span>General education only, not investment advice. · <a href="https://thetimestoday.org/">Back to today’s paper →</a></span>
+</footer>
+</main>
+
+<script>
+/* NEW-TAB: every outside link opens in a new tab */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(h.charAt(0)==='#'||/^(mailto|tel|javascript):/i.test(h))return;a.setAttribute('target','_blank');a.setAttribute('rel','noopener');},true);
+</script>
+<script>
+{
+const SEESAW=`<svg viewBox="0 0 520 170" role="img" aria-label="A seesaw: when the yield end goes up, the bond price end goes down"><rect width="520" height="170" fill="#f3efe4"/><path d="M0 150H520" stroke="#151515" stroke-width="2"/><path d="M260 150l-26 0 26-44 26 44Z" fill="#c9b27a" stroke="#151515" stroke-width="2"/><g transform="rotate(-14 260 106)"><rect x="60" y="98" width="400" height="14" rx="3" fill="#8e1b1b" stroke="#151515" stroke-width="2"/><g transform="translate(92 60)"><rect width="74" height="38" fill="#fff" stroke="#151515" stroke-width="2"/><text x="37" y="25" text-anchor="middle" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="16" fill="#151515">YIELD</text></g><g transform="translate(352 60)"><rect width="74" height="38" fill="#fff" stroke="#151515" stroke-width="2"/><text x="37" y="25" text-anchor="middle" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="16" fill="#151515">PRICE</text></g></g><path d="M118 30v-18m0 0-8 9m8-9 8 9" stroke="#2f7a46" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M402 108v18m0 0-8-9m8 9 8-9" stroke="#8e1b1b" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`;
+
+const T=[
+{id:'indexes',lab:'Stocks',h:'The Dow, the S&P 500 and the Nasdaq',b:[
+ '<b>The Dow</b> (Dow Jones Industrial Average) follows just 30 big, well-known U.S. companies. It is the oldest and most quoted.',
+ '<b>The S&amp;P 500</b> follows 500 large U.S. companies. Most professionals treat it as the best single gauge of the stock market.',
+ '<b>The Nasdaq</b> is heavy with technology companies. The <b>Nasdaq 100</b> in our strip is its 100 largest non-bank companies.',
+ 'When the news says “stocks fell 1%,” it means the average value of the companies in that index fell 1% that day.'],
+ why:'Most 401(k)s, IRAs and pension funds hold these same companies, so these numbers are a rough daily reading on Americans’ retirement savings.'},
+{id:'premarket',lab:'Stocks',h:'Futures and “Pre-Market” Numbers',b:[
+ 'Regular U.S. stock trading runs <b>8:30 a.m. to 3:00 p.m. Central</b>, Monday through Friday.',
+ '<b>Futures</b> are contracts that trade nearly around the clock, so they give an early read on where stocks may open.',
+ 'Our morning snapshot is usually taken before the opening bell, so it shows futures or pre-market levels, not the official close.',
+ 'Big overnight news (a war, an earnings report, a jobs number) shows up in futures first.'],
+ why:'Pre-market moves are a hint, not a promise. They can reverse once regular trading begins.'},
+{id:'treasury',lab:'Bonds',h:'Treasury Bonds and the 10-Year Yield',b:[
+ 'A <b>Treasury</b> is a loan you make to the U.S. government. It promises to pay you interest and return your money on a set date.',
+ 'Short loans (a year or less) are <b>bills</b>; 2 to 10 years are <b>notes</b>; 20 and 30 years are <b>bonds</b>. People often call them all “bonds.”',
+ 'The <b>yield</b> is the yearly interest rate an investor earns if they buy at today’s price.',
+ 'The <b>10-year yield</b> is the most-watched rate in the world. Banks use it as a starting point for many long-term loans.'],
+ why:'Mortgage rates tend to follow the 10-year yield. When it climbs, buying a house or refinancing usually gets more expensive.'},
+{id:'seesaw',lab:'Bonds',h:'Why Bond Prices and Yields Move Opposite',fig:true,b:[
+ 'Say you own a bond that pays <b>4%</b>. Then new bonds start paying <b>5%</b>.',
+ 'Nobody will pay full price for your 4% bond when they can get 5% elsewhere, so its <b>price drops</b> until it offers about the same return.',
+ 'So when you hear “yields rose,” it also means “bond prices fell,” and the reverse.'],
+ why:'Bond funds in retirement accounts can lose value when yields rise quickly, even though Treasuries themselves are very safe.'},
+{id:'long',lab:'Bonds',h:'Long-Term Bonds and the “Yield Curve”',b:[
+ 'A <b>30-year bond</b> ties up money for a long time, so investors usually want a higher rate to make up for that risk.',
+ 'Long-term yields react strongly to worries about <b>inflation</b> and about <b>government deficits and debt</b>.',
+ 'The <b>yield curve</b> compares short-term and long-term rates. Normally long rates are higher.',
+ 'When short rates rise above long rates (an <b>inverted</b> curve), it has often come before a recession, though not every time.'],
+ why:'If long-term yields rise because investors doubt Washington’s finances, the whole country pays more to borrow.'},
+{id:'fed',lab:'The Fed',h:'The Federal Reserve and Interest Rates',b:[
+ 'The <b>Federal Reserve</b> is America’s central bank. Its committee meets eight times a year.',
+ 'It sets a target for the <b>federal funds rate</b>, the rate banks charge each other for overnight loans.',
+ 'It <b>raises</b> rates to cool inflation and <b>cuts</b> them to support jobs and growth.',
+ 'The Fed aims for inflation of about <b>2%</b> a year over time.'],
+ why:'Credit card rates, car loans and savings account rates move with Fed decisions, often within weeks.'},
+{id:'dollar',lab:'Currency',h:'The U.S. Dollar Index',b:[
+ 'The <b>dollar index</b> (often called DXY) measures the dollar against six major currencies: the euro, Japanese yen, British pound, Canadian dollar, Swedish krona and Swiss franc.',
+ 'The euro counts for more than half of the index, so it mostly shows the dollar against Europe.',
+ 'A <b>rising</b> index means the dollar buys more foreign money; a <b>falling</b> index means it buys less.'],
+ why:'A strong dollar makes imports and overseas trips cheaper, but it makes American-made goods pricier abroad, which can hurt U.S. farmers and factories. Oil and gold are priced in dollars, so they often move the opposite way.'},
+{id:'oil',lab:'Energy',h:'Brent, WTI and OPEC',b:[
+ '<b>WTI</b> (West Texas Intermediate) is the U.S. benchmark oil price, based on oil delivered in Cushing, Oklahoma.',
+ '<b>Brent</b> comes from the North Sea and is the world benchmark. Most of the world’s oil is bought and sold at prices tied to it.',
+ '<b>OPEC</b> is a group of oil-producing nations led by Saudi Arabia; with Russia and others it forms <b>OPEC+</b>. It does not set one price. It agrees on how much oil to pump, which pushes Brent and WTI up or down.',
+ 'Brent is usually a few dollars higher than WTI.'],
+ why:'U.S. gasoline prices often track Brent more than WTI, because coastal refineries buy oil at world prices and fuel is traded worldwide. Watch OPEC+ meetings: a cut in output usually means higher prices at the pump.'},
+{id:'gold',lab:'Metals',h:'Gold',b:[
+ 'Gold is priced in U.S. dollars per <b>troy ounce</b> (about 31 grams).',
+ 'It pays no interest, so people hold it for safety: against war, crisis, inflation or a weaker dollar.',
+ 'Central banks around the world buy gold as part of their reserves.',
+ 'Gold often falls when interest rates and the dollar rise, and climbs when they fall.'],
+ why:'A sharp jump in gold is often a sign that investors are nervous about the world, the dollar or government debt.'},
+{id:'silver',lab:'Metals',h:'Silver',b:[
+ 'Silver is both a <b>precious metal</b> like gold and an <b>industrial metal</b> used in solar panels, electronics and medicine.',
+ 'Because factories need it, silver rises and falls with the economy as well as with fear.',
+ 'It swings much more than gold, up and down, in percentage terms.'],
+ why:'Silver can tell you about both investor nerves and factory demand at the same time.'},
+{id:'inflation',lab:'Economy',h:'Inflation and the CPI',b:[
+ '<b>Inflation</b> means prices in general are rising, so each dollar buys a little less.',
+ 'The <b>Consumer Price Index (CPI)</b>, released monthly by the Labor Department, tracks prices of everyday things: groceries, rent, gas, medical care.',
+ '<b>“Core”</b> inflation leaves out food and energy, which jump around, to show the underlying trend.'],
+ why:'Hotter inflation usually means the Fed keeps rates higher for longer, which ripples into loans, bonds, the dollar and stocks.'},
+{id:'jobs',lab:'Economy',h:'The Monthly Jobs Report',b:[
+ 'Usually released on the <b>first Friday</b> of the month at <b>7:30 a.m. Central</b> by the Labor Department.',
+ 'The headline number, <b>nonfarm payrolls</b>, is how many jobs employers added or cut last month.',
+ 'It also gives the <b>unemployment rate</b> and how fast wages are rising.',
+ 'Earlier months are often revised, sometimes by a lot.'],
+ why:'A very strong report can push yields up (the Fed may stay tough); a weak one can raise fears of a slowdown.'}
+];
+
+const g=document.getElementById('grid'), ix=document.getElementById('idx');
+g.innerHTML=T.map(t=>`<article class="card" id="${t.id}"><div class="lab">${t.lab}</div><h3>${t.h}</h3>${t.fig?`<figure class="fig" style="margin-left:0;margin-right:0">${SEESAW}</figure><p class="cap">Like a seesaw: when one end goes up, the other comes down.</p>`:''}<ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul><p class="why"><b>Why it matters</b>${t.why}</p></article>`).join('');
+const SHORT={indexes:'Stock indexes',premarket:'Futures',treasury:'Treasuries',seesaw:'Bond seesaw',long:'Long-term bonds',fed:'The Fed',dollar:'Dollar index',oil:'Oil',gold:'Gold',silver:'Silver',inflation:'Inflation',jobs:'Jobs report'};
+ix.innerHTML=T.map(t=>`<a href="#${t.id}">${SHORT[t.id]}</a>`).join('')+'<a href="#together">How it fits together</a><a href="#ask">Ask Claude ↓</a>';
+
+const Q=['What is a 10-year Treasury, and why does it matter?','Why does Brent oil matter more to U.S. gas prices than OPEC’s price?','How does a strong dollar affect my family?','Why does gold go up when people are afraid?','What happens to my 401(k) when interest rates rise?','What is a recession, and how do we know we’re in one?'];
+const ch=document.getElementById('chips'), ta=document.getElementById('q'), go=document.getElementById('go'), cp=document.getElementById('cp'), msg=document.getElementById('msg');
+Q.forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.addEventListener('click',()=>{ta.value=s;upd();ta.focus();});ch.appendChild(b);});
+
+const PRE='Please explain this to me in plain, everyday language. I follow the news but I am not a finance expert. Use short bullet points (about 5 to 8), avoid jargon or define any term you must use, give one simple real-life example, and end with a line on why it matters to an ordinary American household. Keep it under about 200 words. This is for general understanding, not investment advice.\n\nMy question: ';
+function full(){return PRE+ta.value.trim();}
+function upd(){const v=ta.value.trim();if(v){go.href='https://claude.ai/new?q='+encodeURIComponent(full());go.setAttribute('aria-disabled','false');}else{go.href='https://claude.ai/new';go.setAttribute('aria-disabled','true');}try{localStorage.setItem('mb_q',ta.value);}catch(e){}}
+try{const s=localStorage.getItem('mb_q');if(s)ta.value=s;}catch(e){}
+ta.addEventListener('input',upd);upd();
+cp.addEventListener('click',async()=>{if(!ta.value.trim()){msg.textContent='Type a question first.';return;}try{await navigator.clipboard.writeText(full());msg.textContent='Copied. Paste it into Claude.';}catch(e){ta.select();msg.textContent='Select the text above and copy it.';}});
+}
+</script>
+</body>
+</html>
