@@ -818,33 +818,63 @@ const fit=()=>{
   for(let i=wl.length-1;i>=5&&rail.offsetHeight>leadEl.offsetHeight+4;i--)wl[i].classList.add('cut');
 };
 const norm=x=>x.toLowerCase().replace(/[‘’‛′`]/g,"'").replace(/[“”″]/g,'"');
+const hl=(root,words)=>{
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentNode.closest('svg,script,style,mark')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];let t;while(t=w.nextNode())nodes.push(t);
+  for(const tn of nodes){
+    const s=tn.nodeValue,ls=norm(s);if(ls.length!==s.length)continue;
+    const spans=[];
+    for(const wd of words){let i=0;while((i=ls.indexOf(wd,i))>-1){spans.push([i,i+wd.length]);i+=wd.length}}
+    if(!spans.length)continue;
+    spans.sort((x,y)=>x[0]-y[0]);
+    const merged=[];for(const sp of spans){const l=merged[merged.length-1];if(l&&sp[0]<=l[1])l[1]=Math.max(l[1],sp[1]);else merged.push(sp.slice())}
+    const frag=document.createDocumentFragment();let p=0;
+    for(const [x,y] of merged){if(x>p)frag.appendChild(document.createTextNode(s.slice(p,x)));const m=document.createElement('mark');m.className='qm';m.textContent=s.slice(x,y);frag.appendChild(m);p=y}
+    if(p<s.length)frag.appendChild(document.createTextNode(s.slice(p)));
+    tn.parentNode.replaceChild(frag,tn);
+  }
+};
+const unmark=root=>{for(const m of [...root.querySelectorAll('mark.qm')]){const p=m.parentNode;p.replaceChild(document.createTextNode(m.textContent),m);p.normalize()}};
+/* Also search the parts of the page that are not stories: the Call to Readiness band, Temple Mount Watch, the editor's pages and notices, and the commentary (Mark, Dec 12, 2026) */
+const getXs=()=>[...document.querySelectorAll('.earband,#tmwatch,.fr,.pod,.btc')].filter(el=>!el.closest('.st')&&!el.querySelector('.st'));
+{const st=document.createElement('style');st.textContent='html body .qx.hide{display:none!important}';document.head.appendChild(st);}
+const cmt=document.getElementById('commentary');
+let qcm=null;
+if(cmt){
+  qcm=document.createElement('div');qcm.className='qcm hide';
+  qcm.innerHTML='<a href="#commentary"><b>Found in Today’s Call to Readiness Commentary</b><span></span><i>Read it →</i></a>';
+  const anchor=document.getElementById('idx')||document.querySelector('.tools');
+  if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(qcm,anchor.nextSibling);
+  qcm.addEventListener('click',()=>setTimeout(()=>{const m=cmt.querySelector('mark.qm');if(m){cmt.scrollTop=Math.max(0,m.getBoundingClientRect().top-cmt.getBoundingClientRect().top+cmt.scrollTop-120)}},60));
+  const st=document.createElement('style');
+  st.textContent='.qcm{margin:14px 0;border:1px solid var(--ink);border-left:5px solid var(--red);background:#fff}.qcm a{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 14px;color:var(--ink);text-decoration:none;font:500 15px/1.35 "Libre Franklin",sans-serif}.qcm b{font:700 18px/1.25 Newsreader,Georgia,serif}.qcm span{color:var(--ink2,#444)}.qcm i{font-style:normal;font-weight:700;color:var(--red);margin-left:auto}.qcm a:hover b{text-decoration:underline}';
+  document.head.appendChild(st);
+}
 const run=()=>{
   const v=norm(q.value.trim());
   const words=v.split(/\s+/).filter(Boolean);
   clr.classList.toggle('hide',!v);
   let n=0;
   for(const el of items){
-    el.innerHTML=orig.get(el);
+    unmark(el);
     if(!v){el.classList.remove('hide');continue}
     const txt=norm(el.textContent+' '+(el.dataset.k||''));
     const hit=words.every(w=>txt.includes(w));
     el.classList.toggle('hide',!hit);
-    if(hit){n++;
-      const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentNode.closest('svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-      const nodes=[];let t;while(t=w.nextNode())nodes.push(t);
-      for(const tn of nodes){
-        const s=tn.nodeValue,ls=norm(s);if(ls.length!==s.length)continue;
-        const spans=[];
-        for(const wd of words){let i=0;while((i=ls.indexOf(wd,i))>-1){spans.push([i,i+wd.length]);i+=wd.length}}
-        if(!spans.length)continue;
-        spans.sort((x,y)=>x[0]-y[0]);
-        const merged=[];for(const sp of spans){const l=merged[merged.length-1];if(l&&sp[0]<=l[1])l[1]=Math.max(l[1],sp[1]);else merged.push(sp.slice())}
-        const frag=document.createDocumentFragment();let p=0;
-        for(const [x,y] of merged){if(x>p)frag.appendChild(document.createTextNode(s.slice(p,x)));const m=document.createElement('mark');m.textContent=s.slice(x,y);frag.appendChild(m);p=y}
-        if(p<s.length)frag.appendChild(document.createTextNode(s.slice(p)));
-        tn.parentNode.replaceChild(frag,tn);
-      }
-    }
+    if(hit){n++;hl(el,words)}
+  }
+  for(const el of getXs()){
+    el.classList.add('qx');unmark(el);
+    if(!v){el.classList.remove('hide');continue}
+    const hit=words.every(w=>norm(el.textContent).includes(w));
+    el.classList.toggle('hide',!hit);
+    if(hit){n++;hl(el,words)}
+  }
+  if(cmt&&qcm){
+    unmark(cmt);
+    const hit=!!v&&words.every(w=>norm(cmt.textContent).includes(w));
+    qcm.classList.toggle('hide',!hit);
+    if(hit){n++;hl(cmt,words);const k=cmt.querySelectorAll('mark.qm').length;qcm.querySelector('span').textContent=k+' mention'+(k>1?'s':'')+' of “'+q.value.trim()+'”'}
   }
   document.getElementById('rail').classList.toggle('hide',!!v&&!document.querySelector('#rail .st:not(.hide)'));
   none.classList.toggle('hide',!v||n>0);
@@ -853,10 +883,11 @@ const run=()=>{
 };
 const goFirst=()=>{
   if(!q.value.trim())return;
-  const first=items.find(el=>!el.classList.contains('hide')&&el.offsetParent!==null)||(!none.classList.contains('hide')?none:null);
-  if(!first)return;
+  const cands=[qcm,...getXs(),...items].filter(el=>el&&!el.classList.contains('hide')&&el.offsetParent!==null);
+  if(!none.classList.contains('hide'))cands.push(none);
+  if(!cands.length)return;
   const bar=document.getElementById('tbar');const off=(bar?bar.getBoundingClientRect().height:0)+12;
-  const r=first.getBoundingClientRect();
+  const r=cands.map(el=>el.getBoundingClientRect()).sort((a,b)=>a.top-b.top)[0];
   if(r.top>=off&&r.top<innerHeight*0.6)return;
   scrollTo({top:Math.max(0,r.top+scrollY-off),behavior:'smooth'});
 };
