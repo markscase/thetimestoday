@@ -221,6 +221,7 @@ a:hover{text-decoration:underline;text-underline-offset:2px}
 .ftx p{margin:0 0 9px;font-size:16.5px;line-height:1.5}
 @media(max-width:900px){.feat{grid-template-columns:1fr}.feat.rev .fpic{order:0}}
 .hide{display:none!important}
+html body .st.hide{display:none!important}
 mark{background:#f6e3a6;color:inherit;padding:0 1px}
 .foot{margin-top:18px;border-top:3px double var(--ink);padding-top:14px;display:grid;grid-template-columns:minmax(0,1fr) 300px minmax(0,1fr);align-items:center;gap:14px 28px;font:500 12.5px/1.5 "Libre Franklin",sans-serif;color:#444}
 @media(max-width:900px){.foot{grid-template-columns:1fr}.fr{text-align:left!important}}
@@ -816,19 +817,33 @@ const fit=()=>{
   for(let i=bf.length-1;i>=3&&rail.offsetHeight>leadEl.offsetHeight+4;i--)bf[i].classList.add('cut');
   for(let i=wl.length-1;i>=5&&rail.offsetHeight>leadEl.offsetHeight+4;i--)wl[i].classList.add('cut');
 };
+const norm=x=>x.toLowerCase().replace(/[‘’‛′`]/g,"'").replace(/[“”″]/g,'"');
 const run=()=>{
-  const v=q.value.trim().toLowerCase();
+  const v=norm(q.value.trim());
+  const words=v.split(/\s+/).filter(Boolean);
   clr.classList.toggle('hide',!v);
   let n=0;
   for(const el of items){
     el.innerHTML=orig.get(el);
     if(!v){el.classList.remove('hide');continue}
-    const hit=(el.textContent+' '+(el.dataset.k||'')).toLowerCase().includes(v);
+    const txt=norm(el.textContent+' '+(el.dataset.k||''));
+    const hit=words.every(w=>txt.includes(w));
     el.classList.toggle('hide',!hit);
     if(hit){n++;
       const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:t=>t.parentNode.closest('svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-      const hits=[];let t;while(t=w.nextNode()){if(t.nodeValue.toLowerCase().includes(v))hits.push(t)}
-      for(const tn of hits){const s=tn.nodeValue,i=s.toLowerCase().indexOf(v);const m=document.createElement('mark');m.textContent=s.slice(i,i+v.length);const after=tn.splitText(i);after.nodeValue=s.slice(i+v.length);tn.parentNode.insertBefore(m,after)}
+      const nodes=[];let t;while(t=w.nextNode())nodes.push(t);
+      for(const tn of nodes){
+        const s=tn.nodeValue,ls=norm(s);if(ls.length!==s.length)continue;
+        const spans=[];
+        for(const wd of words){let i=0;while((i=ls.indexOf(wd,i))>-1){spans.push([i,i+wd.length]);i+=wd.length}}
+        if(!spans.length)continue;
+        spans.sort((x,y)=>x[0]-y[0]);
+        const merged=[];for(const sp of spans){const l=merged[merged.length-1];if(l&&sp[0]<=l[1])l[1]=Math.max(l[1],sp[1]);else merged.push(sp.slice())}
+        const frag=document.createDocumentFragment();let p=0;
+        for(const [x,y] of merged){if(x>p)frag.appendChild(document.createTextNode(s.slice(p,x)));const m=document.createElement('mark');m.textContent=s.slice(x,y);frag.appendChild(m);p=y}
+        if(p<s.length)frag.appendChild(document.createTextNode(s.slice(p)));
+        tn.parentNode.replaceChild(frag,tn);
+      }
     }
   }
   document.getElementById('rail').classList.toggle('hide',!!v&&!document.querySelector('#rail .st:not(.hide)'));
@@ -836,11 +851,22 @@ const run=()=>{
   found.textContent=v?(n?`${n} match${n>1?'es':''}`:'No matches'):'';
   fit();
 };
+const goFirst=()=>{
+  if(!q.value.trim())return;
+  const first=items.find(el=>!el.classList.contains('hide')&&el.offsetParent!==null)||(!none.classList.contains('hide')?none:null);
+  if(!first)return;
+  const bar=document.getElementById('tbar');const off=(bar?bar.getBoundingClientRect().height:0)+12;
+  const r=first.getBoundingClientRect();
+  if(r.top>=off&&r.top<innerHeight*0.6)return;
+  scrollTo({top:Math.max(0,r.top+scrollY-off),behavior:'smooth'});
+};
 let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(fit,150)});
 fit();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 addEventListener('load',fit);
-q.addEventListener('input',run);
+let st;
+q.addEventListener('input',()=>{run();clearTimeout(st);if(innerWidth<=900)st=setTimeout(goFirst,900)});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();clearTimeout(st);goFirst();if(innerWidth<=900)q.blur()}});
 clr.addEventListener('click',()=>{q.value='';run();q.focus()});
 }
 </script>
