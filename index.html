@@ -1021,7 +1021,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </style>
 <script>(function(){function mv(){var t=document.querySelector('#israel .tm');var g=document.querySelector('#grid section.grid');if(!t||!g)return;var w=document.getElementById('tmwatch');if(!w){w=document.createElement('section');w.id='tmwatch';w.setAttribute('aria-label','Temple Mount Watch');g.after(w);}w.innerHTML='';w.appendChild(t);var c=document.querySelector('#israel .lab small');if(c)c.textContent=(document.querySelectorAll('#israel > ul > li').length+1)+' stories';}
 mv();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mv);setTimeout(mv,400);})();</script>
-<!-- SECTIONS MENU (Mark, Dec 13, 2026 - Idea 3; keep this block exactly: its comment, <style> and <script>): a red "Sections" button at the left of the sticky top bar on computers and a round red "Sections" button at the bottom right on phones open one grouped menu (Today's News, The World, Faith & Opinion). It replaces the old maroon VIEW ALL SECTIONS bar, which stays in the page but hidden. Links are taken from nav#idx each edition; any section not listed in a group is added to the last group, so none is lost. -->
+<!-- SECTIONS MENU (Mark, Dec 13, 2026 - Idea 3; keep this block exactly: its comment, <style> and <script>): a red "Sections" button at the left of the sticky top bar on computers and a round red "Sections" button at the bottom right on phones open one grouped menu (Today's News, The World, Faith & Opinion). It replaces the old maroon VIEW ALL SECTIONS bar, which stays in the page but hidden. Links are taken from nav#idx each edition; any section not listed in a group is added to the last group, so none is lost. On phones a big red "Close and go back to reading" button stays at the bottom of the open menu (Mark, Dec 13, 2026). -->
 <style>
 .idxlab,#idxbtn,#idx{display:none!important}
 .smbtn{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:0;background:var(--red);color:#fff;font:800 15px "Libre Franklin",sans-serif;cursor:pointer;flex:none}
@@ -1046,13 +1046,21 @@ mv();if(document.readyState==='loading')document.addEventListener('DOMContentLoa
  .smfab{display:inline-flex;position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:78;min-height:50px;padding:0 20px;border-radius:25px;box-shadow:0 4px 14px rgba(0,0,0,.3);font-size:16px}
  #smpanel{left:0;right:0;bottom:0;max-height:82vh;overflow:auto;border-top:3px solid var(--red);border-radius:16px 16px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.25);padding:14px 18px calc(20px + env(safe-area-inset-bottom))}
  #smpanel .smgs{grid-template-columns:1fr;gap:0}
- #smpanel li a{padding:11px 0}}
+ #smpanel li a{padding:11px 0}
+ #smpanel{max-height:78vh;padding-bottom:0}
+ #smpanel .smhd{position:sticky;top:-14px;z-index:2;background:#fff;margin:-14px -18px 6px;padding:14px 18px 8px;border-bottom:1px solid #e6e1d6}
+ #smpanel .smft{position:sticky;bottom:0;z-index:2;background:#fff;margin:8px -18px 0;padding:10px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #cfccc4;box-shadow:0 -6px 12px rgba(0,0,0,.08)}
+ #smpanel .smback{display:flex;width:100%;align-items:center;justify-content:center;gap:10px;min-height:54px;border:0;background:var(--red);color:#fff;font:800 17px "Libre Franklin",sans-serif;cursor:pointer}
+ #smpanel .smx{min-height:44px;font-size:15px;border-width:2px}
+ .smfab[aria-expanded="true"]{display:none}}
+.smft{display:none}
+@media(max-width:900px){#smpanel .smft{display:block}}
 @media(max-width:900px){body{padding-bottom:84px}}
 @media(min-width:901px){.kt{margin-top:26px!important}}
 @media print{.smbtn,#smpanel,#smshade{display:none!important}}
 </style>
 <div id="smshade"></div>
-<div id="smpanel" role="dialog" aria-modal="true" aria-label="Sections"><div class="smhd"><b>Sections</b><button type="button" class="smx" id="smx">Close ✕</button></div><div class="smgs" id="smgs"></div></div>
+<div id="smpanel" role="dialog" aria-modal="true" aria-label="Sections"><div class="smhd"><b>Sections</b><button type="button" class="smx" id="smx">Close ✕</button></div><div class="smgs" id="smgs"></div><div class="smft"><button type="button" class="smback" id="smback"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Close and go back to reading</button></div></div>
 <button type="button" class="smbtn smfab" id="smfab" aria-controls="smpanel" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Sections</button>
 <script>(function(){
 var G=[["Today’s News",["kitchen","rail","in-brief","washington","markets","tech"]],["The World",["israel","tmwatch","mideast","europe","china","southasia","africa"]],["Faith & Opinion",["commentary","church","persecution","religion","blb","thinktanks","cartoons","from-editor"]]];
@@ -1069,6 +1077,7 @@ function open(e){last=e&&e.currentTarget;build();place();panel.classList.add('op
 function close(back){panel.classList.remove('open');shade.classList.remove('open');setx(false);if(back&&last)last.focus({preventScroll:true});}
 [fab,top].forEach(function(b){if(b)b.addEventListener('click',function(e){panel.classList.contains('open')?close(true):open(e);});});
 document.getElementById('smx').addEventListener('click',function(){close(true);});
+document.getElementById('smback').addEventListener('click',function(){close(true);});
 shade.addEventListener('click',function(){close(true);});
 panel.addEventListener('click',function(e){if(e.target.closest('li a'))close(false);});
 panel.addEventListener('keydown',function(e){if(e.key==='Escape')close(true);});
