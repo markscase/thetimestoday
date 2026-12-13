@@ -557,6 +557,10 @@ img.ph{display:block;width:100%;height:auto;object-fit:cover}
 
   <section class="top">
     <aside class="rail" id="rail" data-s="whats-news">
+      <!-- CARTOON AT THE TOP OF AT A GLANCE (Mark, Dec 13, 2026 - Idea A; keep exactly): this card shows the same cartoon as the Today's Cartoon box (div#cartoons); its script copies the picture, title and date from that box, so only the box is ever changed. -->
+      <a class="rtoon" id="rtoon" href="https://thetimestoday.org/cartoons" hidden><span class="rtk">Today’s Cartoon</span><img id="rtimg" alt=""><span class="rtt" id="rtt"></span><span class="rtm">All The Times Today Cartoons →</span></a>
+      <style>.rtoon{display:flex;flex-direction:column;gap:7px;margin:0 0 16px;padding:10px 12px 12px;background:#f3ece0;border-top:4px solid var(--red);color:var(--ink);text-decoration:none!important}.rtoon .rtk{font:800 12px "Libre Franklin",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}.rtoon img{display:block;width:100%;height:auto;border:1px solid var(--ink)}.rtoon .rtt{font:700 19px/1.2 Newsreader,Georgia,serif}.rtoon .rtm{font:700 13px "Libre Franklin",sans-serif;color:var(--red)}.rtoon:hover .rtt,.rtoon:hover .rtm{text-decoration:underline}@media(max-width:900px){.rtoon{margin-top:4px}}</style>
+      <script>(function(){function f(){var b=document.getElementById('cartoons'),c=document.getElementById('rtoon');if(!b||!c)return;var i=b.querySelector('img'),t=b.querySelector('.tkt');if(!i||!t)return;var r=document.getElementById('rtimg');r.src=i.src;r.alt=i.alt;r.width=i.width||640;r.height=i.height||425;document.getElementById('rtt').textContent=t.textContent;c.setAttribute('aria-label','Today’s Cartoon: '+t.textContent+'. See all The Times Today Cartoons');c.hidden=false;}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f();})();</script>
       <h2>At a Glance</h2>
       <p class="rednote"><span>■</span> Red text marks news about Israel and the Middle East.</p>
       <ul id="wn"></ul>
