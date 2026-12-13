@@ -557,7 +557,7 @@ img.ph{display:block;width:100%;height:auto;object-fit:cover}
 
   <section class="top">
     <aside class="rail" id="rail" data-s="whats-news">
-      <h2>What’s News</h2>
+      <h2>At a Glance</h2>
       <p class="rednote"><span>■</span> Red text marks news about Israel and the Middle East.</p>
       <ul id="wn"></ul>
       <h2 class="ib" id="in-brief">In Brief</h2>
@@ -1064,12 +1064,12 @@ mv();if(document.readyState==='loading')document.addEventListener('DOMContentLoa
 <div id="smpanel" role="dialog" aria-modal="true" aria-label="Sections"><div class="smhd"><b>Sections</b><button type="button" class="smx" id="smx">Close ✕</button></div><div class="smgs" id="smgs"></div><div class="smft"><button type="button" class="smback" id="smback"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Close</button></div></div>
 <button type="button" class="smbtn smfab" id="smfab" aria-controls="smpanel" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Sections</button>
 <script>(function(){
-var G=[["Today’s News",["kitchen","rail","in-brief","washington","markets","tech"]],["The World",["israel","tmwatch","mideast","europe","china","southasia","africa"]],["Faith & Opinion",["commentary","church","persecution","religion","blb","thinktanks","cartoons","from-editor"]]];
-var EXTRA={tmwatch:"Temple Mount Watch",cartoons:"Cartoons"};
+var G=[["Today’s News",["kitchen","rail","washington","markets","tech"]],["The World",["israel","tmwatch","mideast","europe","china","southasia","africa"]],["Faith & Opinion",["commentary","church","persecution","religion","blb","thinktanks","cartoons","from-editor"]]];
+var EXTRA={tmwatch:"Temple Mount Watch",cartoons:"Cartoons",rail:"At a Glance"};var SKIP={"in-brief":1};
 var panel=document.getElementById('smpanel'),shade=document.getElementById('smshade'),gs=document.getElementById('smgs'),fab=document.getElementById('smfab'),tb=document.getElementById('tbar'),top=null,last=null;
 if(!panel||!gs)return;
 if(tb){top=fab.cloneNode(true);top.id='smtop';top.className='smbtn smtop';tb.insertBefore(top,tb.firstChild);}
-function names(){var m={};[].forEach.call(document.querySelectorAll('#idx a[href^="#"]'),function(a){m[a.getAttribute('href').slice(1)]=a.textContent.trim();});for(var k in EXTRA)m[k]=EXTRA[k];return m;}
+function names(){var m={};[].forEach.call(document.querySelectorAll('#idx a[href^="#"]'),function(a){m[a.getAttribute('href').slice(1)]=a.textContent.trim();});for(var k in EXTRA)m[k]=EXTRA[k];for(var k2 in SKIP)delete m[k2];return m;}
 function build(){var m=names(),used={},h='';G.forEach(function(g,i){var ids=g[1].slice();if(i===G.length-1)for(var k in m)if(G.every(function(x){return x[1].indexOf(k)<0;}))ids.push(k);
 h+='<div><h3>'+g[0].replace('&','&amp;')+'</h3><ul>';ids.forEach(function(id){if(!m[id]||used[id])return;used[id]=1;h+='<li><a href="#'+id+'">'+m[id].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</a></li>';});h+='</ul></div>';});gs.innerHTML=h;}
 function place(){if(window.innerWidth>900&&tb){var r=tb.getBoundingClientRect();panel.style.top=Math.max(0,r.bottom)+'px';}else panel.style.top='';}
@@ -1084,4 +1084,12 @@ panel.addEventListener('click',function(e){if(e.target.closest('li a'))close(fal
 panel.addEventListener('keydown',function(e){if(e.key==='Escape')close(true);});
 window.addEventListener('resize',function(){if(panel.classList.contains('open'))place();});
 })();</script>
+<!-- AT A GLANCE (Mark, Dec 13, 2026 - keep this block exactly): What's News and In Brief run together as one column titled "At a Glance", with no heading or line between them. #wn and #ib stay as they are underneath. -->
+<style>
+.rail h2.ib{display:none!important}
+#ib{margin-top:0!important;border-top:0!important}
+.rail.wnodd #ib li:nth-child(even){background:transparent!important}
+.rail.wnodd #ib li:nth-child(odd){background:#f6f2ea!important}
+</style>
+<script>(function(){function z(){var r=document.getElementById('rail');if(!r)return;var n=[].filter.call(document.querySelectorAll('#wn > li'),function(l){return l.offsetParent!==null||window.innerWidth<=900;}).length;r.classList.toggle('wnodd',document.querySelectorAll('#wn > li').length%2===1);}z();window.addEventListener('load',z);})();</script>
 </body></html>
