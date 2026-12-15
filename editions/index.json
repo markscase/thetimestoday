@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-15-morning",
+"iso": "2026-12-15",
+"date": "Tuesday, December 15, 2026",
+"edition": "Morning",
+"no": 35,
+"lead": "The Man Who Traded a Rich Pulpit for the Whole World",
+"heads": "The Man Who Traded a Rich Pulpit for the Whole World | Trump Announces a Christmas Ceasefire Between Russia and Ukraine | Around the Kitchen Table | House Democrats Push a $25 Federal Minimum Wage Within Two Years | A Plan to Bar Credit Scores From Insurance Pricing Could Shift Costs to Careful Homeowners | Dave’s Killer Bread and Nature’s Own Loaves Recalled Over Aluminum Pieces | The Russia–Ukraine War | Putin Tells the G20 His War Is ‘Not an Invasion’ and Sets a New Peace Condition | The War with Iran | U.S. Tightens Security at Its European Bases Over a Widening Iranian Threat | CENTCOM & State Department | Pakistan Warns a Top U.S. Diplomat of 25 Terror Groups Based in Afghanistan | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Lapid Tells the EU’s Kallas Israel Will Crack Down on Settler Violence | Iraq’s Leader Warns an Iran-Backed Militia as Its Pullout Deadline Arrives | Fulani Militia Kill an Anglican Priest in Nigeria; a Second Plateau Pastor Is Confirmed Dead | TEMPLE MOUNT WATCH | In Gas-Rich Iran, Faulty Heaters Are Killing Families Before Winter Begins | Trump Singles Out Merz After Germany’s Leader Blasts Putin at the G20 | Congress Nears a Defense Bill Deal as Trump Threatens a Veto Over Iran Limits | U.S. and India Sign a Trade Deal Worth About $500 Billion | Morocco Names Its First-Ever Ambassador to Israel | Gansu Quake Survivors Face Bitter Cold as the Death Toll Reaches 62 | Three Russian Workers Die at Bangladesh’s New Nuclear Plant | Eight Nations Warn of a Dangerous Military Buildup in Sudan’s Blue Nile Region | Police in 13 Agencies Disrupt Akira, a Russia-Linked Ransomware Gang | Christian Doctor Sues Delaware Over a Law Making Her Discuss Assisted Suicide | Pope Leo XIV Names His First Seven New Cardinals | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | The Hope That Purifies by Oswald Chambers",
+"page": "editions/2026-12-15-morning.html",
+"thumb": "editions/thumbs/2026-12-15-morning.jpg",
+"sha256": "39b47fde631a8c4c434f45a5eac39216278d0113e1227d17746a15121a8e2631"
+},
+{
 "id": "2026-12-14-evening",
 "iso": "2026-12-14",
 "date": "Monday, December 14, 2026",
