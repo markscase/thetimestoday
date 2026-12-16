@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-15-evening",
+"iso": "2026-12-15",
+"date": "Tuesday, December 15, 2026",
+"edition": "Evening",
+"no": 37,
+"lead": "The Man Who Traded a Rich Pulpit for the Whole World",
+"heads": "The Man Who Traded a Rich Pulpit for the Whole World | Supreme Court Leaves the Ten Commandments on Classroom Walls in Texas and Louisiana | Around the Kitchen Table | House Democrats Push a $25 Federal Minimum Wage Within Two Years | A Plan to Bar Credit Scores From Insurance Pricing Could Shift Costs to Careful Homeowners | Dave’s Killer Bread and Nature’s Own Loaves Recalled Over Aluminum Pieces | The Russia–Ukraine War | Putin Tells the G20 His War Is ‘Not an Invasion’ and Sets a New Peace Condition | The War with Iran | U.S. Tightens Security at Its European Bases Over a Widening Iranian Threat | CENTCOM & State Department | Pakistan Warns a Top U.S. Diplomat of 25 Terror Groups Based in Afghanistan | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Trump Says He Expects Eisenkot Next Week and a Decision on Iran | Trump Tells Erdogan Turkey’s F-35s and F-16s Are ‘All Set to Go’ | Relatives of a Christian Convert in Sudan Get Death Threats After His Funeral | TEMPLE MOUNT WATCH | Saudi Crown Prince Tells the G20: Reopen the Strait of Hormuz | European Parliament Fines a French Member for Throwing Israel’s Flag at an Oct. 7 Memorial | Senate Sends Melania Trump’s Foster Care Bill to the President | House Votes to Allow E15 Gasoline Year-Round Nationwide | Likud Says Eisenkot Is Giving Away the War’s Gains in Gaza | Chinese 3D Printers Used at a U.S. Nuclear Weapons Lab Before Pentagon Ban | IMF Approves $1.2 Billion for Pakistan but Warns Risks Remain High | Iran Reaches Into Libya and the Sahel, Raising Fears of New Proxies | Social Security Cuts Off State Unemployment Systems Amid Cyberattacks | Oregon Kept a Teen From His Christian Mother for 658 Days | Pope Leo Calls for a Ban on Killer Robots and Binding Rules on AI | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | The Hope That Purifies by Oswald Chambers",
+"page": "editions/2026-12-15-evening.html",
+"thumb": "editions/thumbs/2026-12-15-evening.jpg",
+"sha256": "acfdde7977532dc5987f5f4f163de86bb33b6e4882424a7d1b50d4042a6d6be8"
+},
+{
 "id": "2026-12-15-noon",
 "iso": "2026-12-15",
 "date": "Tuesday, December 15, 2026",
