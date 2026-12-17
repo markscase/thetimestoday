@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-17-morning",
+"iso": "2026-12-17",
+"date": "Thursday, December 17, 2026",
+"edition": "Morning",
+"no": 41,
+"lead": "Trump Vetoes Epstein Files Bill; House Votes on Override Today",
+"heads": "Trump Vetoes Epstein Files Bill; House Votes on Override Today | What Does the Epstein Veto Mean for You? | 1. What the bill would have done | 2. Why the President said no | 3. What happens Thursday | 4. Why it matters at the kitchen table | One important qualification | Related coverage | Eisenkot Will Fly to Florida Tuesday for His First Talks With Trump | Around the Kitchen Table | Amazon Warns a New York Delivery Bill Could Cost 5,000 Jobs | One in Three Young Adults Now Lives With Mom and Dad | Sports Betting Apps Linked to More Bankruptcies, JPMorgan Says | The Russia–Ukraine War | EU Sends Ukraine €3 Billion More as Zelensky Visits Brussels | The War with Iran | Bessent: No Iranian Oil on the Water for the First Time Since 1912 | CENTCOM & State Department | CENTCOM Deputy’s Promotion Stalls Over the Deadly Kuwait Port Attack | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | IDF Halts Artillery Fire in Southern Syria Pending the Peacekeeper Probe | Saudi Arabia Holds Firm as Trump Pushes for Ties With Israel | Nigeria Arrests Seven Suspects in Massacres of Christian Villages | TEMPLE MOUNT WATCH | Asia’s Chip Giants Bet Big on American Factories | EU Leaders Back Opening Ukraine’s Last Membership Talks by Year’s End | House Falls 32 Votes Short on Amendment Barring Noncitizen Voting | Oil Prices Climb a Second Day as Tanker Attacks Stir Supply Fears | Eisenkot Readies Israel’s Terms for a Foreign Force in Gaza Before Meeting Trump | Taiwan and Japan Sign an Economic Framework Deal | India Coal Mine Blast Death Toll Rises to 33 | Nigeria Says 13,000 Nomads Expelled From Niger Are Seeking Refuge | Four State Attorneys General Sue U.S. and Chinese AI Companies | Baptisms Rise at Southern Baptist Churches as Membership Keeps Falling | Pope Leo Urges an End to West Bank Violence in a Call With Herzog | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | The Father’s House and the Lord’s Return",
+"page": "editions/2026-12-17-morning.html",
+"thumb": "editions/thumbs/2026-12-17-morning.jpg",
+"sha256": "faa9f3b45313c4287db21119a65792ad286d768aa9dd9dc54eccbda2c0280c23"
+},
+{
 "id": "2026-12-16-evening",
 "iso": "2026-12-16",
 "date": "Wednesday, December 16, 2026",
