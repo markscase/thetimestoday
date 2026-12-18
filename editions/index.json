@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-18-morning",
+"iso": "2026-12-18",
+"date": "Friday, December 18, 2026",
+"edition": "Morning",
+"no": 44,
+"lead": "Moscow Asks Russians About Using Nuclear Weapons as a New Missile Goes Into Its Silo",
+"heads": "Moscow Asks Russians About Using Nuclear Weapons as a New Missile Goes Into Its Silo | What Does Russia’s Nuclear Talk Mean for You? | 1. The survey | 2. The missile | 3. The flights to Kaliningrad | 4. Why it matters to an American family | One important qualification | Related coverage | Senators Press Lutnick on How America’s Best AI Chips Reached China | Around the Kitchen Table | Samsung Will Build Three More Chip Factories in Texas | Wounded Veterans Would Keep Both Checks Under a Bill Now on Trump’s Desk | Gas Drops to $3.36, the Lowest Since March | The Russia–Ukraine War | Crimean Bridge Is Attacked Again; Cars and Trains Stop | The War with Iran | Iran’s Guards Declare a ‘New Phase’ in Hormuz as Tankers Burn | CENTCOM & State Department | USS George H.W. Bush Kept at Sea a Third Time; Families Miss Christmas | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Netanyahu Will Speak at a Mass Rally Against Eisenkot’s Government | Four Muslim Nations Meet Europeans in Berlin to Break the U.S.-Iran Deadlock | Bangladesh Churches Ask Not to Be Made to Display Islam’s Creed in Their Schools | TEMPLE MOUNT WATCH | Iraq Orders an Iran-Backed Militia to Give Up Its Weapons | King Charles Questions the Plan to Abolish the House of Lords | Senate Farm Bill Leaves Out a Ban on Chinese Purchases of Farmland | Japan Raises Interest Rates to a 31-Year High | A Deadly Mistake in Syria Follows Eisenkot to His First Meeting With Trump | U.S. Says China Misquoted Trump on Taiwan | Attacks on the Taliban Surge Sevenfold, U.N. Report Finds | Ebola Has Killed 6,710 in Congo as Fighting Blocks Doctors | Nvidia Wants to Keep Its Best Chips and Rent Them Out | Rollins Will Fight a Ruling Against Her Christmas and Easter Messages | Statue Found Beheaded Across From the Lourdes Grotto in France | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | Readiness Is Living in the Light of His Coming",
+"page": "editions/2026-12-18-morning.html",
+"thumb": "editions/thumbs/2026-12-18-morning.jpg",
+"sha256": "d125b32ac6c3353b8cba1c001f1e6319cfdbf8685948deb5ee35863d1f8244ea"
+},
+{
 "id": "2026-12-17-evening",
 "iso": "2026-12-17",
 "date": "Thursday, December 17, 2026",
