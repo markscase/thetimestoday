@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-17-evening",
+"iso": "2026-12-17",
+"date": "Thursday, December 17, 2026",
+"edition": "Evening",
+"no": 43,
+"lead": "The Report Card America Doesn’t Want to Read",
+"heads": "The Report Card America Doesn’t Want to Read | WHAT WE SPEND | THE TECHNOLOGY PROBLEM | IT WASN’T JUST COVID | THE ATTENDANCE CRISIS | WHY IT MATTERS BEYOND THE CLASSROOM | WHAT IT MEANS | Helpful links for parents | Teach Them Diligently | Around the Kitchen Table | New York Passes Its Amazon Delivery Law, 41-8, With 5,000 Jobs in Dispute | One in Three Young Adults Now Lives With Mom and Dad | Shoppers Cut Groceries and Dip Into Savings to Pay for Christmas | The Russia–Ukraine War | Ukraine Says Its Strike Halted Production of 250 Russian Missiles | The War with Iran | Iran Hits at Least Eight Oil Tankers in 24 Hours, a Wartime Record | CENTCOM & State Department | State Department Takes Systems Offline After a Possible Cyber Incident | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Police Use Water Cannons as Protests Against Eisenkot’s Government Spread | Iraq Seizes 181 Drones in a Push to Disarm Iran-Backed Militias | White House Condemns the ‘Slaughter’ of 134 in Nigeria’s Plateau State | TEMPLE MOUNT WATCH | America Barely Grows as More People Leave Than Arrive | Romania Says It Stopped Russian Sabotage Plots on Military and Energy Sites | Justice Department Will Fight the New Epstein Files Law in Court | Dow Soars 1,057 Points as Investors Return to Tech Stocks | Iran’s Long Reach: Toronto Synagogues, London Spies and a Sahel Pact | Congress Sends Trump a Bill to Speed Arms Sales to Taiwan | India’s Karnataka State Votes to Repeal Its Anti-Conversion Law | Nigeria’s Power Grid Collapses Twice in 24 Hours | Chinese-Made AI Hacking Tool Breached 81 U.S. Government Servers, Firm Says | HUD to Stop Enforcing Grant Rules That Shut Out Faith-Based Charities | King Charles Ends a Ban on Catholic Prime Ministers Advising on Church Posts | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | The Father’s House and the Lord’s Return",
+"page": "editions/2026-12-17-evening.html",
+"thumb": "editions/thumbs/2026-12-17-evening.jpg",
+"sha256": "a04e08863700163f8a6f6d276b94647143ebe5770dfd6bd8d3e6dab8d30e40b1"
+},
+{
 "id": "2026-12-17-noon",
 "iso": "2026-12-17",
 "date": "Thursday, December 17, 2026",
