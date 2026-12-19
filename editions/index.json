@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-19-morning",
+"iso": "2026-12-19",
+"date": "Saturday, December 19, 2026",
+"edition": "Morning",
+"no": 47,
+"lead": "Two Navy Workers Accused of Selling Security Clearances to More Than 1,000 People",
+"heads": "Two Navy Workers Accused of Selling Security Clearances to More Than 1,000 People | What Do the Clearance Charges Mean for You? | 1. The nation’s secrets | 2. Who is charged | 3. The offices you deal with | 4. Honest workers | One important qualification | Related coverage | More People Left America Than Came, the First Net Loss in 72 Years | Around the Kitchen Table | Foster Farms Will Close a Fresno Poultry Plant, Cutting 1,382 Jobs | Mortgage Rates Slip to 7.15%, the Lowest in Over a Month | Delivery Firm UniUni Stops Taking U.S. Packages Days Before Christmas | The Russia–Ukraine War | Russian Attacks Kill Eight in a Day, Two by Helicopter Fire | The War with Iran | At Least 12 Ships Attacked Near Hormuz This Week | CENTCOM & State Department | Pentagon Leaders Review Plans for a Possible Cuba Operation | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Israel Would Retake Gaza if Hamas Will Not Disarm, Officials Say | Israel’s New Foreign Minister Makes His First Trip, to the Emirates | Seven Senators Offer a Resolution Condemning the Persecution of Christians | TEMPLE MOUNT WATCH | Eisenkot Pleads for Calm at Home Days Before He Meets Trump | Drones Hit Three Merchant Ships Off the Coast of NATO’s Romania | Intelligence on Iran Led to Tighter Security for Top Officials | Cash App’s Owner Admits Failures and Will Pay a $964 Million Penalty | Iran-Backed Militia Defies Iraq’s Order to Disarm | Japan Issues a ‘Megaquake’ Advisory After a 7.4 Earthquake | Nepal’s Foreign Minister Heads to Syria and Israel to Seek Answers | Two Somali States Threaten to Form a Rival Government by New Year’s | Commerce Department Blacklists 47 Foreign Firms Over Advanced Chips | Bank Closed the Accounts of Four Christian Ministries, and No Law Forbids It | Israel’s President Invites Pope Leo to Visit | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | The Refining Work of Tribulations",
+"page": "editions/2026-12-19-morning.html",
+"thumb": "editions/thumbs/2026-12-19-morning.jpg",
+"sha256": "b466ee51c49efcf7902018153ceeca5a3c43755894ec0443b31990d43e761fec"
+},
+{
 "id": "2026-12-18-evening",
 "iso": "2026-12-18",
 "date": "Friday, December 18, 2026",
