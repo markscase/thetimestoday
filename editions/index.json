@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-18-evening",
+"iso": "2026-12-18",
+"date": "Friday, December 18, 2026",
+"edition": "Evening",
+"no": 46,
+"lead": "Trump: U.S. Troops May Leave South Korea; He Plans to Meet Kim",
+"heads": "Trump: U.S. Troops May Leave South Korea; He Plans to Meet Kim | What Does the Korea Warning Mean for You? | 1. Families with someone in uniform | 3. Trade and prices | 4. The danger from the North | 5. A meeting with Kim | One important qualification | Related coverage | Controller Warns Congress That a New AI Flight Tool Puts Flyers at Risk | Around the Kitchen Table | Hackers Cut Off Jobless Checks in Several States | Wounded Veterans Would Keep Both Checks Under a Bill Now on Trump’s Desk | Gas Drops to $3.36, the Lowest Since March | The Russia–Ukraine War | Outnumbered Four to One, Ukraine Says It Cleared Dobropillia | The War with Iran | Trump: Pass the Defense Bill and We Will ‘Finish the Job’ With Iran | CENTCOM & State Department | Hundreds of U.S. Troops Will Train at Guantánamo as Cuba Pressure Grows | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Eisenkot Will Ask Trump for Ten More Years of Military Aid | U.N. Ends Its Lebanon Mission and Gives Peacekeepers a Year to Leave | Egyptian Convert to Christianity Awaits a Verdict That Could Mean Death | TEMPLE MOUNT WATCH | Australia’s Inquiry Lays Attacks on Jewish Sites at Khamenei’s Door | France Calls Out 70,000 Police for a Day of Cost-of-Living Protests | Judge Says Deportees Cannot Be Held at Guantánamo Bay | EPA Eases Truck Engine Rules, Saying It Will Save $18 Billion | Germany Takes a Step Toward Banning Its Most Popular Party | House Panel: Taiwan Still Waits on $21 Billion in U.S. Arms | Pakistan Says It Cannot Endure Terror From Afghanistan ‘Indefinitely’ | Election Violence Has Killed 34 as Nigeria Nears Its January Vote | AI Attacks Are Outrunning the People Who Guard the Internet | Hegseth Restores ‘So Help Me God’ to Military Oath Ceremonies | European Court Faults Turkey for Refusing Greek Orthodox Property Claims | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | Readiness Is Living in the Light of His Coming",
+"page": "editions/2026-12-18-evening.html",
+"thumb": "editions/thumbs/2026-12-18-evening.jpg",
+"sha256": "485a84417c8943b909bc3b5f89b34e116569b69802ea34d49150086e41cef195"
+},
+{
 "id": "2026-12-18-noon",
 "iso": "2026-12-18",
 "date": "Friday, December 18, 2026",
