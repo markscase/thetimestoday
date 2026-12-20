@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-20-noon",
+"iso": "2026-12-20",
+"date": "Sunday, December 20, 2026",
+"edition": "Noon",
+"no": 51,
+"lead": "The Life and Legacy of Lester Sumrall, a Man of the Spirit",
+"heads": "The Life and Legacy of Lester Sumrall, a Man of the Spirit | A Life Divinely Interrupted | Learning to Walk in the Spirit | A Missionary’s World | Teaching the Gifts and Ministries of the Holy Spirit | A Worldwide Legacy | Rubio Calls Cuba a ‘Failed State’ as Marines Head to Guantánamo | Around the Kitchen Table | For Kids, Addictive Screen Habits Matter More Than the Hours | Furniture Stores Struggle as Fewer Families Buy Homes | Social Security Rises 3.6% in January, but Medicare Takes a Share | The Russia–Ukraine War | Ukraine Hits the Crimean Bridge Again, Halting Trains Days Before the Truce | The War with Iran | Car Blast Near Tehran Kills a Technology Manager and a Driver | CENTCOM & State Department | U.S. Moves Ahead With Nearly $7 Billion in Arms for Israel | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Israel Plans to Lengthen Military Service to Three Years | Iraq Orders a Powerful Iran-Backed Militia Broken Up | Congressman: U.S. Aid Will Be Used to Help Free an Egyptian Convert | TEMPLE MOUNT WATCH | Jerusalem Group Sets a 2028 Goal on the Road to a Third Temple | France Arrests Hundreds in a Day of Cost-of-Living Protests | Trump Says a Report on Election Fraud Is Finished but Classified | Economists Expect Prices to Rise More Slowly in 2027 but Stay High | Hezbollah Fills Beirut’s Streets to Fight Its Disarmament | China Used AI and Hidden Money to Sway Taiwan’s Vote, Researcher Says | Attacks on Afghanistan’s Taliban Are Up Sevenfold, the U.N. Reports | Drone Strike in Mali Kills 10, Including Seven Children, Family Says | Senate Votes to Keep America’s Best AI Chips Out of China’s Hands | Huckabee: Israel’s Christian Population Has Grown Sixfold Since 1948 | Pope Welcomes the Christmas Truce in Ukraine and Urges a Lasting Peace | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | A Faith Prepared for His Appearing",
+"page": "editions/2026-12-20-noon.html",
+"thumb": "editions/thumbs/2026-12-20-noon.jpg",
+"sha256": "4ccdfbbf0be1a3ffac5037ca14ef7d6b78be88154b8d19e63690fe9b758b117e"
+},
+{
 "id": "2026-12-20-morning",
 "iso": "2026-12-20",
 "date": "Sunday, December 20, 2026",
