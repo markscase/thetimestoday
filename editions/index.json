@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-20-morning",
+"iso": "2026-12-20",
+"date": "Sunday, December 20, 2026",
+"edition": "Morning",
+"no": 50,
+"lead": "The Life and Legacy of Lester Sumrall, a Man of the Spirit",
+"heads": "The Life and Legacy of Lester Sumrall, a Man of the Spirit | A Life Divinely Interrupted | Learning to Walk in the Spirit | A Missionary’s World | Teaching the Gifts and Ministries of the Holy Spirit | A Worldwide Legacy | Nigeria’s Christians Plead for Protection as Christmas Nears | Around the Kitchen Table | For Kids, Addictive Screen Habits Matter More Than the Hours | Furniture Stores Struggle as Fewer Families Buy Homes | Social Security Rises 3.6% in January, but Medicare Takes a Share | The Russia–Ukraine War | Russian Attacks Kill Seven and Wound 88 Days Before the Holiday Truce | The War with Iran | Iran Confirms a Blacklisted Oil Chief as the U.S. Blockade Squeezes Sales | CENTCOM & State Department | Third Strike in Three Days on a Suspected Drug Boat Kills Four | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Israel’s Cabinet Advances a New Draft Plan for the Ultra-Orthodox | Saudi Strike Killed 10 Near Yemen’s Capital, the Houthis Say | Iraq Asks Christians to Come Home After Most Were Driven Out | TEMPLE MOUNT WATCH | Jerusalem Group Sets a 2028 Goal on the Road to a Third Temple | British Bill Could Bring Charges Against 10-Year-Olds Over Gender Views | Senate Quits for the Year Without a Defense Bill, Ending a 65-Year Streak | The World Took In a Record Amount of Oil by Sea in November | Jordan Hangs Three Men for the Church Attack That Killed Nine | Foreigners Held in China’s Secret Jails Describe Months Alone Under Constant Light | India and Pakistan Summon Each Other’s Diplomats Over a Border Shooting | Violence Is Spreading Ebola in Congo, Health Chief Warns | FAA Plans to Let AI Direct Planes at High Altitude, Report Says | Minnesota Restores Easter to Its Calendar After a Public Outcry | Pope Calls for a Ban on Weapons That Choose Whom to Kill | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | A Faith Prepared for His Appearing",
+"page": "editions/2026-12-20-morning.html",
+"thumb": "editions/thumbs/2026-12-20-morning.jpg",
+"sha256": "444b87b3c84df1c75533b05d76dd3eed666f28ae28454fbc38f0690289e233bb"
+},
+{
 "id": "2026-12-19-evening",
 "iso": "2026-12-19",
 "date": "Saturday, December 19, 2026",
