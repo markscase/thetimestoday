@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-20-evening",
+"iso": "2026-12-20",
+"date": "Sunday, December 20, 2026",
+"edition": "Evening",
+"no": 52,
+"lead": "Rubio Calls Cuba a ‘Failed State’ as Marines Head to Guantánamo",
+"heads": "Rubio Calls Cuba a ‘Failed State’ as Marines Head to Guantánamo | Why Is Washington Turning Up the Pressure on Cuba? | 1. The military side | 2. The economic side | 3. The other side | Related coverage | Congress Extends Warrantless Spying Power Without New Safeguards | Around the Kitchen Table | Washington Starts Tracking How AI Is Changing American Jobs | AI Data Centers Are Pushing Up Family Electric Bills | AI Spending Is Driving Growth. Will Families Share in It? | The Russia–Ukraine War | Canada Pledges $3.15 Billion to Help Pay Ukraine’s Bills in 2027 | The War with Iran | Iran Will Shut Its Government for a Day to Save Fuel | CENTCOM & State Department | Israel’s Eisenkot Heads to Mar-a-Lago Tuesday for His First Talks With Trump | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Protesters Set a Fire Outside the Police Minister’s Home | Drone Hits a Tanker Near Basra, Briefly Halting Iraq’s Oil Loading | Sudan Court Convicts Four Pastors and Orders Them Out of Church Offices | TEMPLE MOUNT WATCH | Japan Approves a $410 Billion Defense Plan as China and Russia Object | Le Pen Would Keep Arming Ukraine but Promise France No New Money | Senate Confirms Nicole Saphier as Surgeon General, 50-47 | USDA Rule Would Close a Food Stamp Loophole and Drop 6.3 Million People | Hezbollah Fills Beirut’s Streets to Fight Its Disarmament | Taiwan Will Require Approval Before Top Chip Engineers Travel to China | Pakistan Demands Answers After Four Citizens Are Killed in Iran | Drone Strike in Mali Kills 10, Including Seven Children, Family Says | A Second Google AI Expert Quits, Urging the Industry to Slow Down | Britain’s Plan to End the House of Lords Puts 26 Bishops’ Seats in Doubt | Pope Leo Tells a Rome Parish to Practice an ‘Intelligent and Dynamic Charity’ | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Today’s Call to Readiness Commentary | A Faith Prepared for His Appearing",
+"page": "editions/2026-12-20-evening.html",
+"thumb": "editions/thumbs/2026-12-20-evening.jpg",
+"sha256": "710388eba54706351d4d2911adfa47709f47184c89a05ae10de5bc364c9cb097"
+},
+{
 "id": "2026-12-20-noon",
 "iso": "2026-12-20",
 "date": "Sunday, December 20, 2026",
