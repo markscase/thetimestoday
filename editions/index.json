@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-21-morning",
+"iso": "2026-12-21",
+"date": "Monday, December 21, 2026",
+"edition": "Morning",
+"no": 53,
+"lead": "Russian Bombardment Leaves 40,000 Ukrainian Families Without Electricity",
+"heads": "Russian Bombardment Leaves 40,000 Ukrainian Families Without Electricity | In the Dark, Days Before Christmas | 2. The wider attack | 3. The other side | 4. The Christmas truce | Related coverage | Christians Attacked at Worship Just Days Before Christmas | Around the Kitchen Table | Washington Considers Major Expansion of Federally Funded Childcare | Christmas Travel Under Threat as Powerful Storm Sweeps Across America | Millions Fewer Children Are on Medicaid. Are They Losing Coverage? | The Russia–Ukraine War | Ukraine Says It Has Won Back Another 39 Square Miles in the East | The War with Iran | Two More Ships Are Hit and Set on Fire in the Strait of Hormuz | CENTCOM & State Department | U.S. Has Let 122 Aid Ships Through Its Blockade of Iran, Command Says | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | THE TIMES TOONS | Israel Gives Hamas Three Months to Disarm | Lebanon Arrests Its Former Army Chief Over the 2020 Beirut Port Blast | Pakistani Christian Is Cleared of Blasphemy After Four Years in Prison | TEMPLE MOUNT WATCH | Eisenkot Answers a Weekend of Violence: ‘We Will Not Yield’ | German States Vote to Study a Ban on the AfD, Now Polling Near 30 Percent | Justice Department Drops Its Old View That the Census Must Count Illegal Immigrants | Workers Now Take Home Less Than Half of the Nation’s Income | Attacks Reach Saudi Arabia’s Ports and Gas Supply | South Korea Says It Has Held No Talks on Pulling Out U.S. Troops | Bangladesh Gives Army Officers Police Powers Before Its Ousted Leader’s Possible Return | Fighting Could Keep Congo’s Ebola Outbreak Burning Until a Vaccine Is Ready | OpenAI Shuts Down an Experiment After AI Agents Set Their Own Goals | Banks Dropped Christian Groups Over Their Beliefs, a Federal Report Says | Pope Tells Vatican Officials to Do More for Victims of Abuse | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Editor’s Commentary | The Relentless Pursuit of the Glory of Man, Part 1 | Today’s Call to Readiness Commentary | Readiness Is a Way of Life, Not Merely an Expectation",
+"page": "editions/2026-12-21-morning.html",
+"thumb": "editions/thumbs/2026-12-21-morning.jpg",
+"sha256": "756569f8df2e50828ab7c091d7b2cc62e9dbc85b3c25cb748e223f4d633f2203"
+},
+{
 "id": "2026-12-20-evening",
 "iso": "2026-12-20",
 "date": "Sunday, December 20, 2026",
