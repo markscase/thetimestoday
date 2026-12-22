@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-22-morning",
+"iso": "2026-12-22",
+"date": "Tuesday, December 22, 2026",
+"edition": "Morning",
+"no": 56,
+"lead": "Trump and Israel’s New Prime Minister Meet Face to Face Today",
+"heads": "How We Report the News | News and commentary, kept apart | Where we stand | How the paper is made | Outside links | Trump and Israel’s New Prime Minister Meet Face to Face Today | What Is Happening? | What Does Today’s Meeting Mean for You? | 1. Iran and the price of oil | 2. Gaza and American troops in the region | 3. Saudi Arabia | One important qualification | Related coverage | Iran Says It Fired Missiles at a U.S. Patriot Site in Kuwait | Around the Kitchen Table | The Christian Way | Christmas Week Brings a Check on Paychecks and Layoffs | Two Storms Threaten the Busiest Travel Days of Christmas Week | Wednesday’s Inflation Report: What It Could Mean for Your Grocery Bill | The Russia–Ukraine War | U.S. Envoys Meet Ukrainians and Russians at the Belarus Border on Holiday Truces | The War with Iran | Iran’s Guard Says It Fired Missiles at a U.S. Patriot Site in Kuwait | CENTCOM & State Department | Pentagon Officials Update Plans for a Possible Cuba Operation | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | The Times Toons | CONSERVATIVE VOICES | Netanyahu Says Israel Should Have Struck Iran by Now; Eisenkot Denies Canceling It | Macron Calls for a New Multinational Mission in Southern Lebanon | U.N. Panel Finds Nicaragua Jailed an Evangelical Pastor for His Faith | TEMPLE MOUNT WATCH | Israel’s Biggest Protest Yet Against Eisenkot Turns Violent in Tel Aviv | Poland Arrests Four Men Accused of Sabotage for Russian Military Intelligence | Plan Would Let Some Stay-at-Home Parents Collect Federal Childcare Aid | Small Businesses Could Band Together for Cheaper Health Insurance | Winter Blackouts in Ukraine as U.S. Envoys Push for Holiday Pauses | China Reports Its First MERS Cases in More Than a Decade; One Patient Has Died | Families Clash With Police as India’s Mine Search Reaches a Ninth Day | WHO Chief Warns Armed Violence Makes Congo’s Ebola Fight Nearly Impossible | Switzerland Warns That AI Is Hunting for Weak Spots in Vital Systems | Most Americans Now Say AI Is Moving Too Fast, and Some Christians Sound an Alarm | Statues of Mary Are Beheaded as Three Catholic Sites Are Attacked Around Brussels | From the Editor | About the Editor, Mark S. Case | Please Share The Times Today | Editor’s Commentary | The Relentless Pursuit of the Glory of Man, Part 1 | The Main Points | Today’s Call to Readiness Commentary | Watch, Pray, and Work",
+"page": "editions/2026-12-22-morning.html",
+"thumb": "editions/thumbs/2026-12-22-morning.jpg",
+"sha256": "112637a9e32e3db1c77cf3ccfd2f1d3472be0c3c951d3cd853562bf1b311dd80"
+},
+{
 "id": "2026-12-21-evening",
 "iso": "2026-12-21",
 "date": "Monday, December 21, 2026",
