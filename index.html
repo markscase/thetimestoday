@@ -962,6 +962,7 @@ const rail=document.getElementById('rail'),leadEl=document.getElementById('lead'
 const fit=()=>{
   const bf=[...rail.querySelectorAll('.bf')],wl=[...rail.querySelectorAll('#wn li')];bf.concat(wl).forEach(b=>b.classList.remove('cut'));
   if(q.value.trim()||innerWidth<=900)return;
+  if(window.ttLay){window.ttLay();return}
   for(let i=bf.length-1;i>=3&&rail.offsetHeight>leadEl.offsetHeight+4;i--)bf[i].classList.add('cut');
   for(let i=wl.length-1;i>=5&&rail.offsetHeight>leadEl.offsetHeight+4;i--)wl[i].classList.add('cut');
 };
@@ -1266,7 +1267,10 @@ window.addEventListener('resize',function(){if(panel.classList.contains('open'))
 <script>(function(){function z(){var r=document.getElementById('rail');if(!r)return;var n=[].filter.call(document.querySelectorAll('#wn > li'),function(l){return l.offsetParent!==null||window.innerWidth<=900;}).length;r.classList.toggle('wnodd',document.querySelectorAll('#wn > li').length%2===1);}z();window.addEventListener('load',z);})();</script>
 <script>/* NOON DEC 13 TWO-HEADLINE LAYOUT (Mark, Dec 13, 2026): on computers show At a Glance up to 10 items and as much of the lead story as makes the lead + second headline end level with it; phones show the lead short with Read full story */
 (function(){var lx=document.getElementById('lx'),btn=document.getElementById('lxbtn'),lead=document.getElementById('lead'),rail=document.getElementById('rail');if(!lx||!btn||!lead||!rail)return;
-function lay(){if(lx.classList.contains('open'))return;var wl=[].slice.call(rail.querySelectorAll('#wn li')),bf=[].slice.call(rail.querySelectorAll('#ib li'));
+/* Dec 25, 2026: At a Glance is always measured against the lead and second headline CLOSED, so its bottom stays even with the closed second headline */
+function lay(){var sq=document.getElementById('q');if(sq&&sq.value.trim()&&window.innerWidth>900)return;var wasOpen=lx.classList.contains('open'),ds=[].slice.call(lead.querySelectorAll('#second details[open]'));if(window.innerWidth<=900){if(!wasOpen)size();return;}
+lx.classList.remove('open');ds.forEach(function(d){d.open=false});size();ds.forEach(function(d){d.open=true});if(wasOpen){lx.classList.add('open');btn.hidden=false;}}
+function size(){var wl=[].slice.call(rail.querySelectorAll('#wn li')),bf=[].slice.call(rail.querySelectorAll('#ib li'));
 lx.style.maxHeight='0px';lx.classList.remove('full');btn.hidden=false;
 if(window.innerWidth<=900)return;
 wl.concat(bf).forEach(function(e){e.classList.remove('cut')});
@@ -1275,6 +1279,7 @@ var need=rail.offsetHeight-lead.offsetHeight,full=lx.scrollHeight;
 if(need>=full-4){lx.style.maxHeight='none';lx.classList.add('full');btn.hidden=true;}else if(need>0){lx.style.maxHeight=need+'px';}
 else{for(var j=all.length-1;j>=0&&rail.offsetHeight>lead.offsetHeight+4;j--){if(!all[j].classList.contains('cut')&&(j>=wl.length?j-wl.length>=3:j>=5))all[j].classList.add('cut');}}}
 btn.addEventListener('click',function(){var o=!lx.classList.contains('open');lx.classList.toggle('open',o);btn.textContent=o?'Show less':'Read full story';btn.setAttribute('aria-expanded',o?'true':'false');if(!o){lay();lead.scrollIntoView({block:'start'});}});
+window.ttLay=lay;
 function later(){setTimeout(lay,120)}
 later();window.addEventListener('load',later);window.addEventListener('resize',later);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(later);})();</script>
 </body></html>
