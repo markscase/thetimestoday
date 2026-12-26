@@ -24,9 +24,9 @@
 <style>
 /* VOICE: a patient teacher on the money page of a good daily paper: plain words, short bullets, no jargon
    IDEA: a newspaper's "Market Basics" reference box, clipped and kept by the reader
-   PICTURE: the question box itself, then a pen-and-ink seesaw for bond prices and yields
+   PICTURE: a pen-and-ink seesaw for bond prices and yields
    COLOUR and TYPE: newsprint, black ink, oxblood accent, as in The Times Today; Newsreader with Libre Franklin labels
-   LAYOUT: ask box on top, topic index, then one card per topic in two columns, closing with how it all connects */
+   LAYOUT: topic index, then one card per topic in two columns, closing with how it all connects */
 :root{color-scheme:light;--paper:#fbfaf6;--desk:#d8d5ce;--ink:#151515;--ink2:#3b3b3b;--mute:#6b6b6b;--red:#8e1b1b;--hair:#cfccc4;--tint:#f5ece8}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.55 Newsreader,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -121,38 +121,6 @@ html{scroll-padding-top:16px}
   <p class="note">Run it backward (cooler inflation, rate cuts expected) and the arrows tend to flip.</p>
 </section>
 
-<style>
-.ask{margin-top:26px;scroll-margin-top:14px;background:#fff;border:1px solid var(--ink);border-top:4px solid var(--red);padding:16px clamp(14px,2.5vw,24px) 14px}
-.ask h2{margin:0 0 4px;font:700 clamp(23px,2.8vw,29px)/1.15 Newsreader,serif}
-.ask .sub{margin:0 0 12px;color:var(--ink2);font-size:16px}
-.ask label{display:block;font:700 13px "Libre Franklin",sans-serif;margin-bottom:6px}
-.ask textarea{width:100%;min-height:92px;resize:vertical;border:1px solid var(--ink);padding:10px 12px;font:400 16px/1.45 "Libre Franklin",sans-serif;color:var(--ink);background:var(--paper)}
-.ask textarea:focus{outline:2px solid var(--red);outline-offset:2px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
-.chips span{font:600 12px "Libre Franklin",sans-serif;color:var(--mute);align-self:center;margin-right:2px}
-.chips button{border:1px solid var(--hair);background:var(--tint);color:var(--ink);font:500 13.5px/1.2 "Libre Franklin",sans-serif;padding:8px 10px;min-height:40px;cursor:pointer;text-align:left}
-.chips button:hover,.chips button:focus-visible{border-color:var(--red);outline:none}
-.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.go{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;background:var(--red);color:#fff!important;text-decoration:none;font:700 15.5px "Libre Franklin",sans-serif;border:0}
-.go:hover{background:#6e1414}.go[aria-disabled=true]{background:#b9a9a6;pointer-events:none}
-.cp{min-height:46px;padding:0 14px;border:1px solid var(--ink);background:#fff;font:600 14px "Libre Franklin",sans-serif;cursor:pointer;color:var(--ink)}
-.cp:hover{background:var(--tint)}
-.msg{font:500 13px "Libre Franklin",sans-serif;color:var(--red);min-height:1em}
-.how{margin:12px 0 0;padding-top:10px;border-top:1px dotted var(--hair);font:400 13px/1.5 "Libre Franklin",sans-serif;color:var(--mute)}
-</style>
-<section class="ask" id="ask" aria-labelledby="askh">
-  <h2 id="askh">Still have a question? Ask Claude.</h2>
-  <p class="sub">Didn’t find what you were looking for above? Type any question about markets, money or the economy. Claude will answer in plain, everyday language, in short bullet points.</p>
-  <label for="q">Your question</label>
-  <textarea id="q" maxlength="600" placeholder="For example: Why do mortgage rates go up when the 10-year Treasury yield rises?"></textarea>
-  <div class="chips" id="chips"><span>Or try one:</span></div>
-  <div class="row">
-    <a class="go" id="go" href="https://claude.ai/new" aria-disabled="true">Ask Claude →</a>
-    <button class="cp" id="cp" type="button">Copy question</button>
-    <span class="msg" id="msg" aria-live="polite"></span>
-  </div>
-  <p class="how">Claude opens in a new tab with your question filled in; press Enter to send. A free Claude account is needed. If the box there is empty, use “Copy question” here and paste it in. Answers are general education, not investment advice.</p>
-</section>
 <footer class="foot">
   <span><b>The Times Today</b> · P.O. Box 330852 · Murfreesboro, TN 37133</span>
   <span>General education only, not investment advice. · <a href="https://thetimestoday.org/">Back to today’s paper →</a></span>
@@ -241,18 +209,7 @@ const T=[
 const g=document.getElementById('grid'), ix=document.getElementById('idx');
 g.innerHTML=T.map(t=>`<article class="card" id="${t.id}"><div class="lab">${t.lab}</div><h3>${t.h}</h3>${t.fig?`<figure class="fig" style="margin-left:0;margin-right:0">${SEESAW}</figure><p class="cap">Like a seesaw: when one end goes up, the other comes down.</p>`:''}<ul>${t.b.map(x=>`<li>${x}</li>`).join('')}</ul><p class="why"><b>Why it matters</b>${t.why}</p></article>`).join('');
 const SHORT={indexes:'Stock indexes',premarket:'Futures',treasury:'Treasuries',seesaw:'Bond seesaw',long:'Long-term bonds',fed:'The Fed',dollar:'Dollar index',oil:'Oil',gold:'Gold',silver:'Silver',inflation:'Inflation',jobs:'Jobs report'};
-ix.innerHTML=T.map(t=>`<a href="#${t.id}">${SHORT[t.id]}</a>`).join('')+'<a href="#together">How it fits together</a><a href="#ask">Ask Claude ↓</a>';
-
-const Q=['What is a 10-year Treasury, and why does it matter?','Why does Brent oil matter more to U.S. gas prices than OPEC’s price?','How does a strong dollar affect my family?','Why does gold go up when people are afraid?','What happens to my 401(k) when interest rates rise?','What is a recession, and how do we know we’re in one?'];
-const ch=document.getElementById('chips'), ta=document.getElementById('q'), go=document.getElementById('go'), cp=document.getElementById('cp'), msg=document.getElementById('msg');
-Q.forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.addEventListener('click',()=>{ta.value=s;upd();ta.focus();});ch.appendChild(b);});
-
-const PRE='Please explain this to me in plain, everyday language. I follow the news but I am not a finance expert. Use short bullet points (about 5 to 8), avoid jargon or define any term you must use, give one simple real-life example, and end with a line on why it matters to an ordinary American household. Keep it under about 200 words. This is for general understanding, not investment advice.\n\nMy question: ';
-function full(){return PRE+ta.value.trim();}
-function upd(){const v=ta.value.trim();if(v){go.href='https://claude.ai/new?q='+encodeURIComponent(full());go.setAttribute('aria-disabled','false');}else{go.href='https://claude.ai/new';go.setAttribute('aria-disabled','true');}try{localStorage.setItem('mb_q',ta.value);}catch(e){}}
-try{const s=localStorage.getItem('mb_q');if(s)ta.value=s;}catch(e){}
-ta.addEventListener('input',upd);upd();
-cp.addEventListener('click',async()=>{if(!ta.value.trim()){msg.textContent='Type a question first.';return;}try{await navigator.clipboard.writeText(full());msg.textContent='Copied. Paste it into Claude.';}catch(e){ta.select();msg.textContent='Select the text above and copy it.';}});
+ix.innerHTML=T.map(t=>`<a href="#${t.id}">${SHORT[t.id]}</a>`).join('')+'<a href="#together">How it fits together</a>';
 }
 </script>
 </body>
