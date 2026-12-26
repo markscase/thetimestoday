@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-25-evening",
+"iso": "2026-12-25",
+"date": "Friday, December 25, 2026",
+"edition": "Evening",
+"no": 67,
+"lead": "For God So Loved the World",
+"heads": "How We Report the News | News and commentary, kept apart | Where we stand | How the paper is made | Outside links | For God So Loved the World | Luke, Chapter 2 | The Birth of Jesus Christ | Glory in the Highest | Circumcision of Jesus | Jesus Presented in the Temple | Simeon Sees God’s Salvation | Anna Bears Witness to the Redeemer | The Family Returns to Nazareth | The Boy Jesus Amazes the Scholars | Jesus Advances in Wisdom and Favor | Read and study | From the Manger to the King of Kings | Around the Kitchen Table | The Christian Way | A New Plan Would Let States Help Pay Parents Who Stay Home | Medicaid’s Work Rule Starts Jan. 1: Who Must Report Hours | Christmas Scams Are Aimed at Older Americans: What to Watch For | The Russia–Ukraine War | Both Sides Claim Violations on the Christmas Truce’s First Day | The War with Iran | Trump Shrugs Off U.S. Chips in Iranian Drones, Renews Threat to Tehran | CENTCOM & State Department | Trump Says the Coming Weeks Will Decide on Military Action in Cuba | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | The Times Toons | CONSERVATIVE VOICES | Eisenkot and Lapid Reach Out to Schumer and Jeffries as Democrats Take Congress | Iraq to Send a Delegation to Tehran as Attacks Hit Tankers in Its Waters | Syria’s Christians Mark a Third Christmas Since Assad, Under a Cloud of Insecurity | TEMPLE MOUNT WATCH | Trump Backs Eisenkot on Hamas, Presses Him on Syria | Russia Summons Former British Defense Secretary Ben Wallace on a “Terrorism” Charge | Pentagon Approves Military Flights to Help ICE With Deportations | Diesel Falls Below $5 a Gallon for the First Time Since July | Trump Warns Iran to ‘Behave’ as Attacks Spread From Iraq to the Gulf | Taiwan’s President Lai Calls for “Peace Through Strength” | Bangladesh Signs a Deal for Chinese J-10 Fighter Jets | Libya’s Khalifa Haftar Hands Command to His Son | Trump Says He Will Sign the AI Chip Export Bill | Minnesota Democrats Restore Easter on the Legislative Calendar | Pope Leo XIV Makes AI Regulation a Hallmark of His Papacy | From the Editor | The Times Today Archives | About the Editor, Mark S. Case | Please Share The Times Today | Editor’s Commentary | The Sons of Issachar Understood the Times and Made Them Known | The Main Points | Today’s First Advent Commentary | The Wonder of the Incarnation | Today’s Weather Across America",
+"page": "editions/2026-12-25-evening.html",
+"thumb": "editions/thumbs/2026-12-25-evening.jpg",
+"sha256": "613457445d2c1976b13bdd6da1e63cbde69d5311da970549427a2ab052dca272"
+},
+{
 "id": "2026-12-25-morning",
 "iso": "2026-12-25",
 "date": "Friday, December 25, 2026",
