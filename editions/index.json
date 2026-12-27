@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-27-morning",
+"iso": "2026-12-27",
+"date": "Sunday, December 27, 2026",
+"edition": "Morning",
+"no": 70,
+"lead": "Cyberattacks Hit Half the States as Hackers Turn to AI",
+"heads": "How We Report the News | Our Editorial Standard | News and commentary, kept apart | Where we stand | How the paper is made | Outside links | Cyberattacks Hit Half the States as Hackers Turn to AI | What Is Happening? | Why Is This Happening Now? | Has Your Money Been Stolen? | What Do These Cyberattacks Mean for You in the USA? | 1. What could it change for you? | 2. How fast is it growing? | 3. Which states, and what was hit? | 4. How many people are affected? | 5. What is happening in Europe? | 6. What is being done about it? | 7. What can you do? | One important qualification | Hezbollah Confirms Israel Killed Its Military Chief Near Beirut | Around the Kitchen Table | The Christian Way | Minimum Wage Goes Up in 16 States on January 1 | Home Insurance Is Still Going Up, but More Slowly | Christmas “Easy Payments” Could Last Into Spring, Dave Ramsey Warns | The Russia–Ukraine War | Russian Missiles Cut Off Water in Kyiv as Thousands Have No Heat | The War with Iran | Iran Put 1,303 People to Death This Year, Rights Group Says | CENTCOM & State Department | Nigeria Asks America for More Drones to Fight Islamist Killers | Watch and Pray | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | The Times Toons | CONSERVATIVE VOICES | Tel Aviv Protest Turns Violent: 31 Officers Hurt, 29 Arrested | Iraq Stays on Highest Alert After the Threat to the U.S. Embassy | Chinese Police Detain an Early Rain Church Leader Before Christmas | TEMPLE MOUNT WATCH | Maker of ChatGPT Says AI Is Now Smarter Than People in Some Ways | Serbia Votes for a New President | Lawmakers in Both Parties Warn Trump Against Striking Cuba | Diesel Falls Below $5 for the First Time Since Summer | American Workers Are Taking Home a Shrinking Share of the Economy | Taiwan Shuts Chinese Drones Out of Government Work | Pakistan Arrests 12 After the Funeral Bombing That Killed 27 | Twenty Die in a Crush at a Christmas Gift Giveaway in Nigeria | California: No Firing by ‘Robo Boss,’ and a Right to Reach a Human | Christian Coaches’ Ministry Counts Nearly 50,000 Decisions for Christ | Scotland’s School Guidance Could Silence Christmas Carols, Group Warns | From the Editor | The Times Today Archives | About the Editor, Mark S. Case | Please Share The Times Today | Editor’s Commentary | The Sons of Issachar Understood the Times and Made Them Known | The Main Points | Today’s Word of Comfort Commentary | Wait With Glad Expectation | Today’s Weather Across America",
+"page": "editions/2026-12-27-morning.html",
+"thumb": "editions/thumbs/2026-12-27-morning.jpg",
+"sha256": "ba0b5747d5cd11eacb3d6fedefc79bd510b5ceedf8b589b4f870d5eec5ed680f"
+},
+{
 "id": "2026-12-26-evening",
 "iso": "2026-12-26",
 "date": "Saturday, December 26, 2026",
