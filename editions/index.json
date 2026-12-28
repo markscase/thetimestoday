@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2026-12-27-evening",
+"iso": "2026-12-27",
+"date": "Sunday, December 27, 2026",
+"edition": "Evening",
+"no": 71,
+"lead": "Cyberattacks Hit Half the States as Hackers Turn to AI",
+"heads": "How We Report the News | Our Editorial Standard | News and commentary, kept apart | Where we stand | How the paper is made | Outside links | Cyberattacks Hit Half the States as Hackers Turn to AI | What Is Happening? | Why Is This Happening Now? | Has Your Money Been Stolen? | What Do These Cyberattacks Mean for You in the USA? | 1. What could it change for you? | 2. How fast is it growing? | 3. Which states, and what was hit? | 4. How many people are affected? | 5. What is happening in Europe? | 6. What is being done about it? | 7. What can you do? | One important qualification | Strong Storm Threatens Millions Headed Home From Christmas | Around the Kitchen Table | The Christian Way | Layoffs Hold Near Their Lowest Level Since 1969 | Mortgage Rates Edge Up to 7.21% | Health Plan Prices Rise Again as Sign-Up Winds Down | The Russia–Ukraine War | Russian Drones Kill One in Kyiv and Injure Eight | The War with Iran | Iran’s Security Forces Confront Students Over Freezing Classrooms | CENTCOM & State Department | U.S. Ships and Refueling Planes Gather Near Cuba | Watch and Pray | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | HOOVER INSTITUTION | THE HERITAGE FOUNDATION | AMERICAN ENTERPRISE INSTITUTE | COMPETITIVE ENTERPRISE INSTITUTE | THE AMERICAN CONSERVATIVE | The Times Toons | CONSERVATIVE VOICES | Eisenkot Promises a ‘Tough Stance’ After a Third Week of Riots | Report: The U.S. Secretly Offered Iran Direct Talks This Month | Mobs Attack Christians at Christmas in India’s West Bengal | TEMPLE MOUNT WATCH | Maker of ChatGPT Says AI Is Now Smarter Than People in Some Ways | Poland Says Another Drone, Probably Russian, Entered Its Airspace | Trump Says He Will Ban Sending Money From the U.S. to Somalia | Trump Keeps Eight Coal Plants Ready for Winter | Israeli Plan Would Bring One Million Jewish People Home in Ten Years | China Finishes Two Trade Probes of the U.S. but Holds Back the Results | Bangladesh Braces for the Return of Its Ousted Leader | Sudan Declares Ethiopia an ‘Aggressor State’ as Thousands Flee | Philadelphia Lets Google’s AI Tune Its Traffic Lights | New York Pastor Reads From the Quran on Christmas Eve | Pope Leo: Homes Are ‘Privileged Places of God’s Presence’ | From the Editor | The Times Today Archives | About the Editor, Mark S. Case | Please Share The Times Today | Editor’s Commentary | The Sons of Issachar Understood the Times and Made Them Known | The Main Points | Today’s Word of Comfort Commentary | Wait With Glad Expectation | Today’s Weather Across America",
+"page": "editions/2026-12-27-evening.html",
+"thumb": "editions/thumbs/2026-12-27-evening.jpg",
+"sha256": "7d454cbff73806e702876421a12fa6f090aa1e408f2fc05f2b05d9e511fdc51f"
+},
+{
 "id": "2026-12-27-morning",
 "iso": "2026-12-27",
 "date": "Sunday, December 27, 2026",
