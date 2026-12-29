@@ -63,6 +63,7 @@ a{color:var(--red);font-weight:600}
 .card img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .card a:hover .shot{box-shadow:0 2px 4px rgba(0,0,0,.12),0 12px 28px rgba(0,0,0,.16);transform:translateY(-2px)}
 .card .meta{display:block;margin:10px 0 3px;font:700 12.5px "Libre Franklin",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.card .upd{display:block;margin:0 0 3px;font:600 13px/1.35 "Libre Franklin",sans-serif;color:#444}
 .card .hd{display:block;font:600 18px/1.3 Newsreader,Georgia,serif}
 .card a:hover .hd{color:var(--red);text-decoration:underline}
 .pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin:34px 0 8px;padding:14px 0;border-top:3px double var(--ink);border-bottom:1px solid #cfcac0}
@@ -84,7 +85,7 @@ a{color:var(--red);font-weight:600}
 <div class="rule"></div>
 <nav class="topnav" aria-label="Archive"><a href="https://thetimestoday.org/">← The Times Today home</a><a href="https://thetimestoday.org/editions">First archive page</a></nav>
 <h1>Past Editions</h1>
-<p class="intro">Every edition of <i>The Times Today</i>, newest first. Click a page to open the full edition.</p>
+<p class="intro">Every edition of <i>The Times Today</i>, newest first. Click a page to open the full edition. When a top story changes during the day, that updated paper is saved here too, right after its edition.</p>
 <div class="srch" role="search"><label for="q">Search all editions</label><div class="srow"><input id="q" type="search" placeholder="A date, an edition or a headline word, e.g. December 12, Evening, Serbia" autocomplete="off"><button type="button" id="go">Search</button><button type="button" id="clr">Clear</button></div><div class="count" id="cnt" aria-live="polite">Loading editions…</div></div>
 <ul class="grid" id="grid"></ul>
 <p class="none" id="none">No editions match your search. Try another word, or press Clear.</p>
@@ -100,13 +101,13 @@ function norm(s){return (s||'').toLowerCase().replace(/[\u2018\u2019]/g,"'").rep
 function short(e){var d=new Date(e.iso+'T12:00:00');return ['Sun.','Mon.','Tue.','Wed.','Thu.','Fri.','Sat.'][d.getDay()]+', '+MO[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
 function render(){var s=prm();q.value=s.q;var words=s.q?norm(s.q).split(/\s+/):[];
-var list=all.filter(function(e){if(!words.length)return true;var t=norm([e.date,short(e),e.edition+' edition','no. '+e.no,'no '+e.no,e.lead,e.heads].join(' '));return words.every(function(w){return t.indexOf(w)>-1;});});
+var list=all.filter(function(e){if(!words.length)return true;var t=norm([e.date,short(e),e.edition+' edition','no. '+e.no,'no '+e.no,e.update?'update '+e.update+' '+e.time+' '+(e.note||''):'',e.lead,e.heads].join(' '));return words.every(function(w){return t.indexOf(w)>-1;});});
 var pages=Math.max(1,Math.ceil(list.length/PER)),p=Math.min(s.p,pages),from=(p-1)*PER,items=list.slice(from,from+PER);
-grid.textContent='';items.forEach(function(e){var li=el('li','card'),a=el('a');a.href='https://thetimestoday.org/'+e.page;a.setAttribute('aria-label',e.edition+' Edition, '+e.date+', No. '+e.no+': '+e.lead);
-var sh=el('span','shot'),im=document.createElement('img');im.src='https://thetimestoday.org/'+e.thumb;im.alt='Front page of the '+e.edition+' Edition, '+e.date;im.loading='lazy';im.width=640;im.height=733;sh.appendChild(im);a.appendChild(sh);
-a.appendChild(el('span','meta',e.edition+' Edition · '+short(e)+' · No. '+e.no));a.appendChild(el('span','hd',e.lead));li.appendChild(a);grid.appendChild(li);});
+grid.textContent='';items.forEach(function(e){var li=el('li','card'),a=el('a');a.href='https://thetimestoday.org/'+e.page;a.setAttribute('aria-label',e.edition+' Edition, '+e.date+', No. '+e.no+(e.update?', Update '+e.update+', '+e.time:'')+': '+e.lead);
+var sh=el('span','shot'),im=document.createElement('img');im.src='https://thetimestoday.org/'+e.thumb;im.alt='Front page of the '+e.edition+' Edition, '+e.date+(e.update?', Update '+e.update:'');im.loading='lazy';im.width=640;im.height=733;sh.appendChild(im);a.appendChild(sh);
+a.appendChild(el('span','meta',e.edition+' Edition · '+short(e)+' · No. '+e.no));if(e.update)a.appendChild(el('span','upd','Update '+e.update+' · '+e.time+(e.note?' · '+e.note:'')));a.appendChild(el('span','hd',e.lead));li.appendChild(a);grid.appendChild(li);});
 none.style.display=list.length?'none':'block';
-cnt.textContent=s.q?(list.length+(list.length==1?' edition matches':' editions match')+' \u201c'+s.q+'\u201d'+(list.length?' · page '+p+' of '+pages:'')):(all.length+(all.length==1?' edition':' editions')+' in the archive · page '+p+' of '+pages);
+var ne=all.filter(function(e){return !e.update;}).length;cnt.textContent=s.q?(list.length+(list.length==1?' edition matches':' editions match')+' \u201c'+s.q+'\u201d'+(list.length?' · page '+p+' of '+pages:'')):(ne+(ne==1?' edition':' editions')+(all.length>ne?' and '+(all.length-ne)+' midday update'+(all.length-ne==1?'':'s'):'')+' in the archive · page '+p+' of '+pages);
 pager.textContent='';function lk(lbl,n,dis,cls,aria){if(dis){var x=el('span','pg dis',lbl);x.setAttribute('aria-hidden','true');pager.appendChild(x);return;}var a=el('a',cls||'',lbl);a.href=url(n,s.q);if(aria)a.setAttribute('aria-label',aria);pager.appendChild(a);}
 lk('« First',1,p==1,'','First archive page');lk('‹ Newer',p-1,p==1,'','Newer editions');
 var lo=Math.max(1,p-3),hi=Math.min(pages,lo+6);lo=Math.max(1,hi-6);for(var i=lo;i<=hi;i++){if(i==p){var c=el('span','pg cur',String(i));c.setAttribute('aria-current','page');pager.appendChild(c);}else lk(String(i),i,false,'','Archive page '+i);}
