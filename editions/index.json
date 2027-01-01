@@ -1,6 +1,18 @@
 {
 "editions": [
 {
+"id": "2027-01-01-morning",
+"iso": "2027-01-01",
+"date": "Friday, January 1, 2027",
+"edition": "Morning",
+"no": 80,
+"lead": "America Rings In 2027",
+"heads": "America Rings In 2027 | What Is Happening? | How Did America Welcome the New Year? | 1. The night in New York | 2. Across the country and the world | 3. Beneath the fireworks | 4. A word for the new year | Appeals Court Sides With Parents Against California’s School Secrecy Law | Around the Kitchen Table | The Christian Way | More Employers Drop Health Coverage for Working Spouses | What It Takes to Buy a Home in 2027: $116,793 a Year | The Standard Deduction and Child Tax Credit Go Up in 2027 | The Russia–Ukraine War | New Year Truce Appears to Hold; More Prisoners to Go Home | The War with Iran | Five Muslim Nations Plan a Peace Trip to Tehran | CENTCOM & State Department | Pentagon Reworks Its Plans in Case Cuba Strikes Back | Watch and Pray | Conservative Think Tanks | THE FEDERALIST | NATIONAL REVIEW | THE AMERICAN CONSERVATIVE | AMERICAN ENTERPRISE INSTITUTE | HOOVER INSTITUTION | COMPETITIVE ENTERPRISE INSTITUTE | THE HERITAGE FOUNDATION | The Times Toons | CONSERVATIVE VOICES | Israel Says No Rockets From Gaza Crossed the Border in 2026 | U.S. Embassy in Kuwait Warns Americans of Houthi Attacks | In Uganda, Three Brothers Beat a New Christian After a Christmas Service | TEMPLE MOUNT WATCH | What Changes for You on New Year’s Day | Spain to Vote on a New Conservative Leader January 12 and 13 | Trump Turns a 1954 Law on Groups Tied to Communist Cuba | Diesel Set a Record in 2026: $5.21 a Gallon | In 20 Texas Public Schools, Students Are Leading Bible Clubs | China Has Slowed Its Building of Nuclear Warheads, Pentagon Says | Former Envoy: Pakistan May Try to Push Out the Taliban in 2027 | Drones Strike a City in Eastern Sudan as the War Spreads | AT&T Gets the Go-Ahead to Shut Off More Copper Phone Lines | After Every Disaster This Year, Baptists Showed Up | 9 in 10 Australian Christians in Survey Say It Is More Dangerous to Believe | From the Editor | How We Report the News | Our Editorial Standard | News and commentary, kept apart | Where we stand | How the paper is made | Outside links | The Times Today Archives | About the Editor, Mark S. Case | Please Share The Times Today | Editor’s Commentary | The Sons of Issachar Understood the Times and Made Them Known | The Main Points | Today’s Call to Readiness Commentary | …As You See the Day Approaching | Today’s Weather Across America",
+"page": "editions/2027-01-01-morning.html",
+"thumb": "editions/thumbs/2027-01-01-morning.jpg",
+"sha256": "4daff50dcd4a68576e25dcf0b59a810fd202b8c5131392a586ee370789ccad6a"
+},
+{
 "id": "2026-12-31-evening",
 "iso": "2026-12-31",
 "date": "Thursday, December 31, 2026",
