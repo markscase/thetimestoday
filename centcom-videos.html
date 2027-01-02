@@ -111,9 +111,10 @@ h1.kh{font-size:clamp(30px,4.6vw,48px);line-height:1.05;letter-spacing:-.8px;mar
 </main>
 <script>(function(){var V=[].slice.call(document.querySelectorAll('.cv video')),R=new Map(),still=matchMedia('(prefers-reduced-motion:reduce)').matches,cur=null;
 function go(v){v._me=true;if(!v.getAttribute('src'))v.src=v.dataset.f||v.dataset.s;var r=v.play();if(r&&r.catch)r.catch(function(){})}
+/* KEEP when this page is rebuilt (Mark approved, Jan 1, 2027, 10:14 PM). Load every video ahead of time: a video with no src has a dead play button in Chrome. */V.forEach(function(v){if(!v.getAttribute('src')){v.preload='metadata';v.src=v.dataset.f||v.dataset.s}});
 V.forEach(function(v){v.muted=true;v.addEventListener('error',function(){if(v.dataset.f&&v.getAttribute('src')===v.dataset.f){v.src=v.dataset.s;v.dataset.f='';go(v)}});
 v.addEventListener('pointerdown',function(){if(!v.getAttribute('src'))v.src=v.dataset.f||v.dataset.s});
-v.addEventListener('pause',function(){if(!v._auto&&R.get(v)>.5)v._held=true;v._auto=false});v.addEventListener('play',function(){v._held=false;V.forEach(function(o){if(o!==v&&!o.paused){o._auto=true;o.pause()}})})});
+v.addEventListener('pause',function(){/* pressed while still loading means play, not pause */if(!v._auto&&!v.played.length){go(v);return}if(!v._auto&&R.get(v)>.5)v._held=true;v._auto=false});v.addEventListener('play',function(){v._held=false;V.forEach(function(o){if(o!==v&&!o.paused){o._auto=true;o.pause()}})})});
 function pick(){if(still)return;if(cur&&!cur.paused&&!cur.muted&&R.get(cur)>.2)return;var b=null,m=.6;V.forEach(function(v){var r=R.get(v)||0;if(r>m+.05||(r>=.6&&!b)){b=v;m=r}});if(b===cur&&b&&!b.paused)return;if(cur&&cur!==b&&!cur.paused){cur._auto=true;cur.pause()}cur=b;if(b&&!b._held)go(b)}
 if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){e.forEach(function(x){R.set(x.target,x.intersectionRatio)});pick()},{threshold:[0,.2,.4,.6,.8,1]});V.forEach(function(v){o.observe(v)})}})();</script>
 </body></html>
